@@ -1,9 +1,9 @@
-V	29973077
+V	29973081
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
 T	산군토벌기	범계: 산군토벌기|범계 산군토벌기	https://m.booking.naver.com/booking/12/bizes/1564927/items/7525534
 T	WHAT A TRIP!	왓 어 트립|왓어트립	
-S	날마다 노는 학교	날마다 노는 학교 강남	https://m.booking.naver.com/booking/12/bizes/1611365
-T	NINE GAMES	나인게임즈|나인 게임즈	https://m.booking.naver.com/booking/12/bizes/1611365/items/7496646
+S	날마다 노는 학교	날마다 노는 학교 서초	https://m.booking.naver.com/booking/12/bizes/1611365
+T	You've got Mail	유브갓메일|유브 갓 메일|날마다노는학교	https://m.booking.naver.com/booking/12/bizes/1611365/items/7496646
 S	넥스트에디션 건대2호점	넥스트에디션 건대2호점 건대	https://nextedition.co.kr/reservation/geondae-2/
 T	동화나라 수비대		
 T	빛을 구해줘		
