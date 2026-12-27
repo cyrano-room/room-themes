@@ -1,7 +1,9 @@
-V	29973061
+V	29973073
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
 T	산군토벌기	범계: 산군토벌기|범계 산군토벌기	https://m.booking.naver.com/booking/12/bizes/1564927/items/7525534
 T	WHAT A TRIP!	왓 어 트립|왓어트립	
+S	날마다 노는 학교	날마다 노는 학교 강남	https://m.booking.naver.com/booking/12/bizes/1611365
+T	NINE GAMES	나인게임즈|나인 게임즈	
 S	넥스트에디션 건대2호점	넥스트에디션 건대2호점 건대	https://nextedition.co.kr/reservation/geondae-2/
 T	동화나라 수비대		
 T	빛을 구해줘		
@@ -16,6 +18,8 @@ T	문장
 T	별		
 T	자격		
 T	쥐		
+S	더챕터 홍대점	더챕터 홍대점 홍대	https://m.booking.naver.com/booking/12/bizes/1473904
+T	선택	Chapter 01|chapter 01 : 선택	https://m.booking.naver.com/booking/12/bizes/1473904/items/6973906
 S	둠이스케이프 1호점	둠이스케이프 1호점	https://doomescape.com/layout/res/home.php?go=rev.make&s_zizum=1
 T	기담정		
 T	나폴리탄		
@@ -43,8 +47,12 @@ T	클락아웃
 T	편지		
 S	딥띵커 홍대점	딥띵커 홍대점 홍대	https://deepthinker.co.kr/reservation/?loc=24
 T	옹이의 꿈		
-S	로드 유미플레이 1관	로드 유미플레이 1관 홍대	https://booking.naver.com/booking/12/bizes/1661745
+S	러시아워 시네마틱	러시아워 시네마틱 광주	https://m.booking.naver.com/booking/12/bizes/1370021
+T	투스타		https://m.booking.naver.com/booking/12/bizes/1370021/items/7816995
+S	로드 유미플레이 1관	로드 유미플레이 1관 홍대	https://m.booking.naver.com/booking/12/bizes/1661745
 T	INSANE	인세인	https://booking.naver.com/booking/12/bizes/1661745/items/7713929
+S	로드 유미플레이 2관	로드 유미플레이 2관 홍대	https://m.booking.naver.com/booking/12/bizes/1752702
+T	REVIVER	리바이버	https://m.booking.naver.com/booking/12/bizes/1752702/items/8119273
 S	룸엘이스케이프 신림2호점	룸엘이스케이프 신림2호점 신림	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=6
 T	귀장고		
 S	룸엘이스케이프 신림3호점	룸엘이스케이프 신림3호점 신림	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=3
@@ -292,6 +300,8 @@ T	미씽 삭스 미스터리		https://oasismuseum.com/ticket?id=5
 T	배드 타임 (BÆD TIME)	BAED TIME|배드타임	https://oasismuseum.com/ticket?id=6
 T	업사이드 다운		https://oasismuseum.com/ticket?id=1
 T	하이 맥스 (HIGH MAX)	하이맥스	https://oasismuseum.com/ticket?id=8
+S	이머시브스튜디오 홍대2극장	이머시브스튜디오 홍대2극장 홍대	https://m.booking.naver.com/booking/12/bizes/1677218
+T	BLACK MUSE	블랙뮤즈|블랙 뮤즈	https://m.booking.naver.com/booking/12/bizes/1677218/items/7772044
 S	제로월드 강남점	제로월드 강남점 강남	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=4
 T	나비효과		
 T	링		
@@ -386,6 +396,8 @@ T	가암성당
 T	난 너의 보이		
 T	심야성당		
 T	좌뇌우뇌연구소(문제방)	좌뇌우뇌연구소	
+S	키앤노크 의정부점	키앤노크 의정부점 의정부	https://m.booking.naver.com/booking/12/bizes/1743732
+T	Ms. Intelligence	미스 인텔리전스|미스인텔리전스	https://m.booking.naver.com/booking/12/bizes/1743732/items/8126482
 S	키이스케이프 강남점	키이스케이프 강남점	https://keyescape.com/reservation1.php?zizum_num=3
 T	그카지말라캤자나		
 T	살랑살랑연구소		
