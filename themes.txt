@@ -1,7 +1,13 @@
-V	29973039
+V	29973061
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
 T	산군토벌기	범계: 산군토벌기|범계 산군토벌기	https://m.booking.naver.com/booking/12/bizes/1564927/items/7525534
 T	WHAT A TRIP!	왓 어 트립|왓어트립	
+S	넥스트에디션 건대2호점	넥스트에디션 건대2호점 건대	https://nextedition.co.kr/reservation/geondae-2/
+T	동화나라 수비대		
+T	빛을 구해줘		
+T	생존자	유명호 씨의 진술	
+T	커튼콜		
+T	Make-up		
 S	단편선 강남점	단편선 강남	https://www.dpsnnn.com/reserve_g
 T	상자		
 T	행복		
@@ -32,6 +38,32 @@ T	허수아비
 S	드림이스케이프 건대점	드림이스케이프 건대점 건대	https://m.booking.naver.com/booking/12/bizes/843881
 T	바야흐로, 여름이었다	여름이었다	https://m.booking.naver.com/booking/12/bizes/843881/items/6627331
 T	ALLTHEBOX PARADISE	올더박스 파라다이스|올더박스	https://m.booking.naver.com/booking/12/bizes/843881/items/5294116
+S	딥띵커 다크	딥띵커 다크 홍대	https://deepthinker.co.kr/reservation/?loc=54
+T	클락아웃		
+T	편지		
+S	딥띵커 홍대점	딥띵커 홍대점 홍대	https://deepthinker.co.kr/reservation/?loc=24
+T	옹이의 꿈		
+S	로드 유미플레이 1관	로드 유미플레이 1관 홍대	https://booking.naver.com/booking/12/bizes/1661745
+T	INSANE	인세인	https://booking.naver.com/booking/12/bizes/1661745/items/7713929
+S	룸엘이스케이프 신림2호점	룸엘이스케이프 신림2호점 신림	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=6
+T	귀장고		
+S	룸엘이스케이프 신림3호점	룸엘이스케이프 신림3호점 신림	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=3
+T	FILTER(필터)	필터	
+S	룸엘이스케이프 신림점	룸엘이스케이프 신림점 신림	https://booking.naver.com/booking/12/bizes/164665
+T	아빠.. 어디가?		https://booking.naver.com/booking/12/bizes/164665/items/3191714
+T	악몽		https://booking.naver.com/booking/12/bizes/164665/items/2867985
+T	트레져헌터		https://booking.naver.com/booking/12/bizes/164665/items/2807684
+T	METRO	메트로	https://booking.naver.com/booking/12/bizes/164665/items/3216438
+S	룸엘이스케이프 홍대1호점	룸엘이스케이프 홍대1호점 홍대	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=2
+T	베니		
+T	퇴근길		
+S	룸익스케이프 인디고블루점	룸익스케이프 인디고블루점 신촌	https://ex-cape.com/reservation
+T	플라이 미 투 더 문		
+T	홀리몰리, 몰 몰 몰!		
+S	룸즈에이 강남점	룸즈에이 강남점 강남	https://roomsa.co.kr/
+T	메가 게임		
+S	룸즈에이 대구스테이지점	룸즈에이 대구스테이지점 대구	https://roomsa.co.kr/
+T	우정게임		
 S	머더파커 건대1호점	머더파커 건대1호점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S6
 T	꽁노리		
 T	어은꿈이진루다		
@@ -103,6 +135,26 @@ T	경성 연쇄실종사건
 T	그달동네		
 T	이미지 세탁소		
 T	And I met E		
+S	서울이스케이프룸 대구 동성로점	서울이스케이프룸 대구 동성로점 대구 동성로	https://www.seoul-escape.com/reservation?branch=4
+T	만찬		
+T	엘리베이터		
+T	오모테나시		
+T	접견		
+T	춘단화	봄을 잘라낸 꽃	
+T	카지노		
+T	파킹랏		
+T	팩토리		
+S	서울이스케이프룸 리틀보이	서울이스케이프룸 리틀보이 홍대	https://www.seoul-escape.com/reservation?branch=9
+T	박스오피스		
+T	신스틸러		
+S	서울이스케이프룸 부산 서면점	서울이스케이프룸 부산 서면점 부산 서면	https://www.seoul-escape.com/reservation?branch=6
+T	404호 살인사건		
+T	알카트라즈 지하감옥		
+T	유러피안 스파이		
+T	죽음을 부르는 재즈바		
+T	회장님의 서재		
+S	서울이스케이프룸 홍대점	서울이스케이프룸 홍대점 홍대	https://www.seoul-escape.com/reservation?branch=1
+T	오시리스		
 S	셜록홈즈 구월인천점	셜록홈즈 구월인천점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=13
 T	던전을 부탁해		
 T	사라민		
@@ -206,6 +258,13 @@ T	호텔:사라진 다이아몬드
 S	소우주 인계갤러리점	소우주 인계갤러리점 수원	https://m.booking.naver.com/booking/12/bizes/1475514
 T	갇힘의 미학	갇힘의미학	https://m.booking.naver.com/booking/12/bizes/1475514/items/7943064
 T	시간의 균열	시간의균열	https://m.booking.naver.com/booking/12/bizes/1475514/items/6975549
+S	숨바꼭질 2호점	숨바꼭질 2호점 광주	http://www.hideescape.com/layout/res/home.php?go=rev.make&s_zizum=2
+T	호렵 : 범의 탈을 쓴 여우	호렵	
+S	신촌 나의신방	나의신방 신촌점 신촌	https://xn--910bj3tlmfz4e.com/layout/res/home.php?go=rev.make
+T	신촌성심병원		
+T	플로이드 호텔		
+T	Chaser:한마음 폐공장	체이서	
+T	Hanna Is Fired[한나는 해고됐어]	한나는 해고됐어	
 S	싸인이스케이프 강남시티점	싸인이스케이프 강남시티점 서울	http://www.signescape.com/sub/sub03_1.html?R_JIJEM=S6
 T	러너웨이		
 T	EXPRESS		
@@ -222,6 +281,76 @@ S	싸인이스케이프 홍대점	싸인이스케이프 홍대점 서울	http://
 T	거상		
 T	졸업		
 T	하이팜		
+S	오늘의 한 페이지 강남점	오늘의 한 페이지 강남점 강남	https://page-today.co.kr/
+T	용하다 용해!! 용팔도령	용팔도령	
+S	오아시스뮤지엄	오아시스뮤지엄	https://oasismuseum.com/ticket
+T	4 SUM 1		https://oasismuseum.com/ticket?id=15
+S	오아시스뮤지엄 신촌점	오아시스뮤지엄 신촌점 신촌	https://oasismuseum.com/ticket
+T	콜렉터 하우스		https://oasismuseum.com/ticket?id=17
+S	오아시스뮤지엄 홍대점	오아시스뮤지엄 홍대점 홍대	https://oasismuseum.com/ticket
+T	미씽 삭스 미스터리		https://oasismuseum.com/ticket?id=5
+T	배드 타임 (BÆD TIME)	BAED TIME|배드타임	https://oasismuseum.com/ticket?id=6
+T	업사이드 다운		https://oasismuseum.com/ticket?id=1
+T	하이 맥스 (HIGH MAX)	하이맥스	https://oasismuseum.com/ticket?id=8
+S	제로월드 강남점	제로월드 강남점 강남	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=4
+T	나비효과		
+T	링		
+T	아이엠		
+T	어느겨울밤2		
+T	제로		
+T	제로호텔L		
+T	콜러		
+T	포레스트 (FORREST)	포레스트	
+T	헐!		
+T	DONE	던	
+S	제로월드 김포본점	제로월드 김포본점 김포	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=1
+T	검은사원 SE		
+T	복희네 사진관 SE		
+T	성역전설		
+T	어느 겨울밤		
+T	인형괴담		
+T	제로호텔		
+T	최면		
+T	탈옥 : 특별수용소		
+T	피노키오 대탈출		
+T	해리포터의 모험 SE : 마법모자의 위기		
+T	FEAR		
+S	제로월드 다이브 건대점	제로월드 다이브 건대점 건대	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=B&zizum_num=2
+T	오르골 (ORGEL)		
+T	인터뷰 (INTERVIEW)		
+T	타쿠의 심야괴담		
+S	제로월드 홍대점	제로월드 홍대점 홍대	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=5
+T	깜방탈출		
+T	사랑...하는...감?		
+T	층간소음		
+T	ALIVE	얼라이브	
+T	NOX	녹스	
+S	지구별방탈출 대구점	지구별방탈출 대구점 대구 동성로	https://www.xn--2e0b040a4xj.com/reservation?branch=1
+T	너의 겨울은 가고, 봄은 온다		
+T	단디해라		
+T	만월 <<꿈을 훔치는 요괴>>		
+T	사명 : 투쟁의 노래		
+T	우리 아빠		
+T	잉카		
+T	펭귄키우기		
+S	지구별방탈출 홍대라스트시티점	지구별방탈출 홍대라스트시티점 홍대	https://www.xn--2e0b040a4xj.com/reservation?branch=4
+T	라스트코어		
+T	멸종위기종 탐사대		
+T	섀도우		
+T	스위티		
+T	스텔라		
+T	카부트		
+T	纹身(문신)	문신	
+T	alone(얼론)	얼론	
+S	지구별방탈출 홍대어드벤처점	지구별방탈출 홍대어드벤처점 홍대	https://www.xn--2e0b040a4xj.com/reservation?branch=2
+T	미스터리		
+T	아몬 : 새벽을 여는 소년		
+T	잔향		
+T	지난날을 잊었다		
+T	퀘스트 : 여정의 시작		
+T	PINOCCHIO(피노키오)		
+S	지구별방탈출 홍대픽처스점	지구별방탈출 홍대픽처스점 홍대	https://www.xn--2e0b040a4xj.com/reservation?branch=5
+T	헌터		
 S	찰리이스케이프 2호점	찰리이스케이프 2호점 잠실	https://m.booking.naver.com/booking/12/bizes/1585385
 T	퀴즈카페2	퀴즈카페 2	
 S	채널27 버터플라이점	채널27 버터플라이점 홍대	https://m.booking.naver.com/booking/12/bizes/1498729
@@ -357,6 +486,9 @@ S	플레이33 티켓투점	플레이33 티켓투점	https://play33.kr/reservatio
 T	일심여관		
 S	플레이33 홍대점	플레이33 홍대점	https://play33.kr/reservation?branch=4
 T	피안화		
+S	홍대 토끼굴	토끼굴 홍대점 홍대	https://www.rabbitholeescape.co.kr/reservation?branch=1
+T	두껍아 두껍아 헌집줄게 새집다오	두껍아	
+T	행운만물상		
 S	황금열쇠 강남점(타임스퀘어)	황금열쇠 강남점(타임스퀘어)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=5
 T	섬 : 잊혀진 이야기		
 T	NOMON : THE ORDEAL		
