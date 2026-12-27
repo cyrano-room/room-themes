@@ -1,4 +1,4 @@
-V	29973081
+V	29973086
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
 T	산군토벌기	범계: 산군토벌기|범계 산군토벌기	https://m.booking.naver.com/booking/12/bizes/1564927/items/7525534
 T	WHAT A TRIP!	왓 어 트립|왓어트립	
@@ -9,7 +9,7 @@ T	동화나라 수비대
 T	빛을 구해줘		
 T	생존자	유명호 씨의 진술	
 T	커튼콜		
-T	Make-up		
+T	Make-up	메이크업	
 S	단편선 강남점	단편선 강남	https://www.dpsnnn.com/reserve_g
 T	상자		
 T	행복		
@@ -24,7 +24,7 @@ S	둠이스케이프 1호점	둠이스케이프 1호점	https://doomescape.com/l
 T	기담정		
 T	나폴리탄		
 T	인앤아웃		
-T	Rendering		
+T	Rendering	렌더링	
 S	둠이스케이프 2호점	둠이스케이프 2호점	https://doomescape.com/layout/res/home.php?go=rev.make&s_zizum=2
 T	디스토피아		
 T	운명		
@@ -41,7 +41,7 @@ T	옵스큐라
 T	허수아비		
 S	드림이스케이프 건대점	드림이스케이프 건대점 건대	https://m.booking.naver.com/booking/12/bizes/843881
 T	바야흐로, 여름이었다	여름이었다	https://m.booking.naver.com/booking/12/bizes/843881/items/6627331
-T	ALLTHEBOX PARADISE	올더박스 파라다이스|올더박스	https://m.booking.naver.com/booking/12/bizes/843881/items/5294116
+T	ALLTHEBOX PARADISE	올더박스 파라다이스|올더박스|올 더 박스 패러다이스	https://m.booking.naver.com/booking/12/bizes/843881/items/5294116
 S	딥띵커 다크	딥띵커 다크 홍대	https://deepthinker.co.kr/reservation/?loc=54
 T	클락아웃		
 T	편지		
@@ -97,7 +97,7 @@ S	머더파커 WOW 잠실점	머더파커 WOW 잠실점 서울	http://murderpark
 T	난 그저 여행만 했을 뿐인데.. 70분	난 그저 여행만 했을 뿐인데..	
 T	아틀라스(ATLAS) 70분	아틀라스	
 T	파커랜드 70분	파커랜드	
-T	G.A.S.A. 70분	G.A.S.A.	
+T	G.A.S.A. 70분	G.A.S.A.|가사	
 S	머더파커 WOW 홍대점	머더파커 WOW 홍대점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S13
 T	선택받은 자60분	선택받은 자	
 T	하(HA) 60분	하	
@@ -106,29 +106,29 @@ S	비트포비아 강남던전	비트포비아 던전 강남던전	https://xdung
 T	강남목욕탕		
 T	대호시장 살인사건		
 T	마음을 그려드립니다		
-T	LOST KINGDOM : 잊혀진 전설		
+T	LOST KINGDOM : 잊혀진 전설	로스트 킹덤|로스트 킹덤 잊혀진 전설	
 S	비트포비아 강남던전Ⅱ	비트포비아 던전 강남던전Ⅱ	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=4
-T	LOST KINGDOM2 : 대탐험의 시작		
-T	MAYDAY		
+T	LOST KINGDOM2 : 대탐험의 시작	로스트 킹덤2|로스트 킹덤2 대탐험의 시작	
+T	MAYDAY	메이데이	
 S	비트포비아 던전101	비트포비아 던전 던전101	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=1
 T	전래동 자살사건		
-T	화생설화 : Blooming		
-T	LET’S PLAY TOGETHER		
-T	MST 엔터테인먼트		
+T	화생설화 : Blooming	블루밍|화생설화 블루밍	
+T	LET’S PLAY TOGETHER	렛츠 플레이 투게더	
+T	MST 엔터테인먼트	엠에스티 엔터테인먼트	
 S	비트포비아 던전루나(강남)	비트포비아 던전 던전루나(강남)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=6
 T	3일		
 T	검은 운명의 밤		
 S	비트포비아 던전스텔라(강남)	비트포비아 던전 던전스텔라(강남)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=9
 T	데스티니 앤드 타로		
 T	響 : 향	향	
-T	TIENTANG CITY		
+T	TIENTANG CITY	티엔탕 시티	
 S	비트포비아 서면던전 레드(부산)	비트포비아 던전 서면던전 레드(부산)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=10
 T	고시원 살인사건		
 T	당감동 정육점		
 T	부적		
 T	산장으로의 초대		
 T	어느 수집가의 집		
-T	AMEN		
+T	AMEN	아멘	
 S	비트포비아 서면던전(부산)	비트포비아 던전 서면던전(부산)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=7
 T	꿈의 공장 (부산 서면)	꿈의 공장	
 T	날씨의 신 (부산 서면)	날씨의 신	
@@ -142,7 +142,7 @@ S	비트포비아 홍대던전Ⅲ	비트포비아 던전 홍대던전Ⅲ	https:/
 T	경성 연쇄실종사건		
 T	그달동네		
 T	이미지 세탁소		
-T	And I met E		
+T	And I met E	앤드 아이 멧 이|앤 아이 멧 이	
 S	서울이스케이프룸 대구 동성로점	서울이스케이프룸 대구 동성로점 대구 동성로	https://www.seoul-escape.com/reservation?branch=4
 T	만찬		
 T	엘리베이터		
@@ -199,7 +199,7 @@ T	꿈사탕(60분)	꿈사탕
 T	데스게임:벼랑 끝에 선 자들(50분)	데스게임:벼랑 끝에 선 자들	
 T	제4구역(50분)	제4구역	
 T	프로젝트 루나(60분)	프로젝트 루나	
-T	RE:PEAT(65분)	RE:PEAT	
+T	RE:PEAT(65분)	RE:PEAT|리피트	
 S	셜록홈즈 부평점	셜록홈즈 부평점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=45
 T	[프리미엄] 나쁜놈 나쁜놈 나쁜놈	나쁜놈 나쁜놈 나쁜놈	
 T	[프리미엄]펜타킬(70분)	펜타킬	
@@ -219,7 +219,7 @@ T	절대로클릭금지
 T	피의제물바라지		
 T	학교괴담_삼거리고등학교의비밀		
 T	회사원(Available in English)	회사원	
-T	Club데쓰포우(Available in English)	Club데쓰포우	
+T	Club데쓰포우(Available in English)	Club데쓰포우|클럽데쓰포우|클럽데스포우	
 S	셜록홈즈 수원역2호점	셜록홈즈 수원역2호점	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=113
 T	[프리미엄]비밀번호 찾기(70분)	비밀번호 찾기	
 T	402호 병실		
@@ -228,7 +228,7 @@ T	그레이백작가의 밀실
 T	우수사원		
 T	인생은 실전이다 종만아		
 T	제4창고에서의 탈출		
-T	ASDF		
+T	ASDF	에이에스디에프	
 S	셜록홈즈 수원역점	셜록홈즈 수원역점	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=100
 T	022		
 T	1980 레트로게임룸		
@@ -243,8 +243,8 @@ T	그는 남쪽을 꿈꾸지 않았다.
 T	기담 (RENEW)	기담	
 T	라이트랠리		
 T	무제		
-T	A TOY (테마 설명 필독)	A TOY	
-T	WHO ARE U?		
+T	A TOY (테마 설명 필독)	A TOY|어 토이	
+T	WHO ARE U?	후 아 유|WHO ARE YOU	
 S	셜록홈즈 잠실1호점	셜록홈즈 잠실1호점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=35
 T	무속인 살인사건		
 T	미대교수의 비밀		
@@ -272,11 +272,11 @@ S	신촌 나의신방	나의신방 신촌점 신촌	https://xn--910bj3tlmfz4e.co
 T	신촌성심병원		
 T	플로이드 호텔		
 T	Chaser:한마음 폐공장	체이서	
-T	Hanna Is Fired[한나는 해고됐어]	한나는 해고됐어	
+T	Hanna Is Fired[한나는 해고됐어]	한나는 해고됐어|한나 이즈 파이어드	
 S	싸인이스케이프 강남시티점	싸인이스케이프 강남시티점 서울	http://www.signescape.com/sub/sub03_1.html?R_JIJEM=S6
 T	러너웨이		
-T	EXPRESS		
-T	MUST		
+T	EXPRESS	익스프레스	
+T	MUST	머스트	
 S	싸인이스케이프 성대역점	싸인이스케이프 성대역점 수원	http://www.signescape.com/sub/sub03_1.html?R_JIJEM=S2
 T	각성(Awakening)	각성	
 T	고시텔(3층)	고시텔	
@@ -292,7 +292,7 @@ T	하이팜
 S	오늘의 한 페이지 강남점	오늘의 한 페이지 강남점 강남	https://page-today.co.kr/
 T	용하다 용해!! 용팔도령	용팔도령	
 S	오아시스뮤지엄	오아시스뮤지엄	https://oasismuseum.com/ticket
-T	4 SUM 1		https://oasismuseum.com/ticket?id=15
+T	4 SUM 1	포 썸 원|포 섬 원	https://oasismuseum.com/ticket?id=15
 S	오아시스뮤지엄 신촌점	오아시스뮤지엄 신촌점 신촌	https://oasismuseum.com/ticket
 T	콜렉터 하우스		https://oasismuseum.com/ticket?id=17
 S	오아시스뮤지엄 홍대점	오아시스뮤지엄 홍대점 홍대	https://oasismuseum.com/ticket
@@ -308,7 +308,7 @@ T	링
 T	아이엠		
 T	어느겨울밤2		
 T	제로		
-T	제로호텔L		
+T	제로호텔L	제로호텔 엘	
 T	콜러		
 T	포레스트 (FORREST)	포레스트	
 T	헐!		
@@ -324,7 +324,7 @@ T	최면
 T	탈옥 : 특별수용소		
 T	피노키오 대탈출		
 T	해리포터의 모험 SE : 마법모자의 위기		
-T	FEAR		
+T	FEAR	피어	
 S	제로월드 다이브 건대점	제로월드 다이브 건대점 건대	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=B&zizum_num=2
 T	오르골 (ORGEL)		
 T	인터뷰 (INTERVIEW)		
@@ -333,7 +333,7 @@ S	제로월드 홍대점	제로월드 홍대점 홍대	https://zeroworldkorea.co
 T	깜방탈출		
 T	사랑...하는...감?		
 T	층간소음		
-T	ALIVE	얼라이브	
+T	ALIVE	얼라이브|어라이브	
 T	NOX	녹스	
 S	지구별방탈출 대구점	지구별방탈출 대구점 대구 동성로	https://www.xn--2e0b040a4xj.com/reservation?branch=1
 T	너의 겨울은 가고, 봄은 온다		
@@ -406,9 +406,9 @@ S	키이스케이프 더오름	키이스케이프 더오름	https://keyescape.co
 T	네드		
 T	엔제리오		
 S	키이스케이프 메모리컴퍼니	키이스케이프 메모리컴퍼니	https://keyescape.com/reservation1.php?zizum_num=18
-T	FILM BY BOB		
-T	FILM BY EDDY		
-T	FILM BY STEVE		
+T	FILM BY BOB	필름 바이 밥|밥	
+T	FILM BY EDDY	필름 바이 에디|에디	
+T	FILM BY STEVE	필름 바이 스티브|스티브	
 S	키이스케이프 백산방역	키이스케이프 백산방역	https://keyescape.com/reservation1.php?zizum_num=31
 T	미명도감: 이어도사나		
 T	미명도감: 최초의 어둑시니		
@@ -419,12 +419,12 @@ T	신비의숲 고대마법의 비밀
 T	정신병동		
 T	파파라치		
 S	키이스케이프 에버랜드	키이스케이프 에버랜드	https://www.everland.com/everland/map/01/01/H100V06093?alarm=true
-T	Memory of Poppy	메모리카니발 파피|메모리카니발 Poppy|파피	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000028&high_menu_id=0102&forward_method=getProduct
-T	Memory of Ricky	메모리카니발 리키|메모리카니발 Ricky|리키	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000031&high_menu_id=0102&forward_method=getProduct
-T	Memory of Tony	메모리카니발 토니|메모리카니발 Tony|토니	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000030&high_menu_id=0102&forward_method=getProduct
+T	Memory of Poppy	메모리카니발 파피|메모리카니발 Poppy|파피|메모리 오브 파피	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000028&high_menu_id=0102&forward_method=getProduct
+T	Memory of Ricky	메모리카니발 리키|메모리카니발 Ricky|리키|메모리 오브 리키	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000031&high_menu_id=0102&forward_method=getProduct
+T	Memory of Tony	메모리카니발 토니|메모리카니발 Tony|토니|메모리 오브 토니	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000030&high_menu_id=0102&forward_method=getProduct
 S	키이스케이프 우주라이크	키이스케이프 우주라이크	https://keyescape.com/reservation1.php?zizum_num=16
-T	US		
-T	WANNA GO HOME		
+T	US	어스	
+T	WANNA GO HOME	워너 고 홈	
 S	키이스케이프 전주점	키이스케이프 전주점	https://keyescape.com/reservation1.php?zizum_num=7
 T	사라진 목격자		
 T	살랑살랑연구소		
@@ -437,18 +437,18 @@ T	홀리데이
 S	키이스케이프 후즈데어	키이스케이프 후즈데어	https://keyescape.com/reservation1.php?zizum_num=23
 T	괴록		
 T	투투 어드벤쳐		
-T	AYAKO		
+T	AYAKO	아야코	
 S	키이스케이프 LOG_IN 1	키이스케이프 LOG_IN 1	https://keyescape.com/reservation1.php?zizum_num=19
 T	머니머니패키지		
-T	FOR FREE		
+T	FOR FREE	포 프리	
 S	키이스케이프 LOG_IN 2	키이스케이프 LOG_IN 2	https://keyescape.com/reservation1.php?zizum_num=20
-T	A GENTLE MONDAY		
-T	BACK TO THE SCENE+		
-T	NOT MONKEY PROJECT		
+T	A GENTLE MONDAY	어 젠틀 먼데이	
+T	BACK TO THE SCENE+	백 투 더 씬|백 투 더 신	
+T	NOT MONKEY PROJECT	낫 몽키 프로젝트	
 S	키이스케이프 STATION	키이스케이프 STATION	https://keyescape.com/reservation1.php?zizum_num=22
 T	내 방		
 T	머니머니부동산		
-T	NOSTALGIA VISTA		
+T	NOSTALGIA VISTA	노스탤지어 비스타|노스텔지어 비스타|노스텔지아 비스타	
 S	티켓투이스케이프 홍대	티켓투이스케이프 홍대	https://m.booking.naver.com/booking/12/bizes/1465742
 T	364일		https://m.booking.naver.com/booking/12/bizes/1465742/items/6974721
 T	갤럭시 익스프레스	갤럭시익스프레스	https://m.booking.naver.com/booking/12/bizes/1465742/items/6939701
@@ -471,16 +471,16 @@ T	EP2 : 열쇠공의 이중생활
 T	EP3 : 눈 먼 귀금속상인의 후회		
 T	EP4 : 주인 없는 낡은 서점		
 S	포인트나인 건대점	포인트나인 건대점	https://point-nine.com/layout/res/home.php?go=rev.make&s_zizum=5
-T	ALBA		
-T	Jack in the Show		
-T	RETURN		
+T	ALBA	알바	
+T	Jack in the Show	잭 인 더 쇼	
+T	RETURN	리턴	
 S	포인트나인 홍대점	포인트나인 홍대점	https://point-nine.com/layout/res/home.php?go=rev.make&s_zizum=6
-T	LISTEN		
-T	SILENT		
+T	LISTEN	리슨	
+T	SILENT	사일런트	
 S	프랭크의 골동품가게	프랭크의 골동품가게 강남	https://thefrank.co.kr/layout/res/home.php?go=rev.make
-T	Brooklyn My Love		
-T	My Private Heaven		
-T	Plan to save my dear		
+T	Brooklyn My Love	브루클린 마이 러브	
+T	My Private Heaven	마이 프라이빗 헤븐	
+T	Plan to save my dear	플랜 투 세이브 마이 디어	
 S	플레이33 건대점	플레이33 건대점	https://play33.kr/reservation?branch=1
 T	그 날		
 T	다이얼		
@@ -490,10 +490,10 @@ T	강천여자고등학교
 T	우울해서 빵 샀어		
 T	자각몽(自覺夢)	자각몽	
 T	좌충우돌 꼬마마법사		
-T	I am Still Here, ELLEN		
+T	I am Still Here, ELLEN	아이 엠 스틸 히어 엘렌|엘렌	
 S	플레이33 수원점	플레이33 수원점	https://play33.kr/reservation?branch=7
 T	기억 : 끝나지 않을 꿈		
-T	학부모 보호구역 : CLASSIFIED		
+T	학부모 보호구역 : CLASSIFIED	학부모 보호구역 클래시파이드	
 S	플레이33 티켓투점	플레이33 티켓투점	https://play33.kr/reservation?branch=8
 T	일심여관		
 S	플레이33 홍대점	플레이33 홍대점	https://play33.kr/reservation?branch=4
@@ -503,32 +503,32 @@ T	두껍아 두껍아 헌집줄게 새집다오	두껍아
 T	행운만물상		
 S	황금열쇠 강남점(타임스퀘어)	황금열쇠 강남점(타임스퀘어)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=5
 T	섬 : 잊혀진 이야기		
-T	NOMON : THE ORDEAL		
+T	NOMON : THE ORDEAL	노몬 디 오딜|노몬 더 오딜	
 S	황금열쇠 강남점(플라워로드)	황금열쇠 강남점(플라워로드)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=6
-T	ANOTHER		
-T	BACK화점		
+T	ANOTHER	어나더	
+T	BACK화점	백화점	
 S	황금열쇠 건대점	황금열쇠 황금열쇠 방탈출카페 건대점	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=7
-T	fl[ae]sh		
-T	NOW HERE		
+T	fl[ae]sh	플래시|플래쉬|플레시	
+T	NOW HERE	나우 히어	
 S	황금열쇠 대구동성로2호점(더킹)	황금열쇠 대구동성로2호점(더킹)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=11
-T	2Ways		
+T	2Ways	투 웨이즈|투 웨이스	
 T	냥탐정 셜록캣		
 T	다시, 너에게		
 T	지옥		
-T	BAD ROB BAD		
-T	HEAVEN		
-T	LAST		
-T	PILGRIM		
+T	BAD ROB BAD	배드 랍 배드|배드 롭 배드	
+T	HEAVEN	헤븐	
+T	LAST	라스트	
+T	PILGRIM	필그림	
 S	황금열쇠 대구동성로점(본점)	황금열쇠 대구동성로점(본점)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=1
 T	가이아 기적의땅		
 T	경산		
 T	타임스틸러		
-T	JAIL.O		
-T	X됐다		
+T	JAIL.O	제일오|제일로|자일로	
+T	X됐다	엑스됐다	
 S	황금열쇠 아케이드 천안점	황금열쇠 황금열쇠 아케이드 천안점	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=12
 T	(주)저세상		
 T	괴물		
-T	THE R?DDLE		
+T	THE R?DDLE	더 리들|THE RIDDLE	
 S	히든스위치 홍대점	히든스위치 홍대점 홍대	https://m.booking.naver.com/booking/13/bizes/324554
 T	AUDREY	오드리	
 T	MISSING	미싱	
