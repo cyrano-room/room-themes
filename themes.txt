@@ -1,4 +1,4 @@
-V	29974221
+V	29974246
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 T	3318	삼삼일팔|3318 탈옥	
@@ -199,8 +199,12 @@ T	이미지 세탁소
 T	And I met E	앤드 아이 멧 이|앤 아이 멧 이	
 S	상상의문 수원점	상상의문 수원점 수원	https://xn--z92b74ha268d.com/layout/res/home.php?go=rev.make&s_zizum=5
 A	경기 수원 인계	경기 수원시 팔달구 인계로138번길 44, 4층
+T	복도끝		
 T	영안실		
+T	직박구리:남친탐구생활		
+T	퍼펫쇼		
 T	혼숨		
+T	DKDK컴퍼니	디케이디케이컴퍼니	
 S	서울이스케이프룸 대구 동성로점	서울이스케이프룸 대구 동성로점 대구 동성로	https://www.seoul-escape.com/reservation?branch=4
 A	대구 동성로	대구 중구 동성로6길 52, 3, 4층
 T	만찬		
@@ -225,6 +229,14 @@ T	회장님의 서재
 S	서울이스케이프룸 홍대점	서울이스케이프룸 홍대점 홍대	https://www.seoul-escape.com/reservation?branch=1
 A	서울 홍대	서울 마포구 와우산로17길 11, 코스모스빌딩 3층
 T	오시리스		
+S	셜록홈즈 광명철산점	셜록홈즈 광명철산점 경기 광명	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=116
+A	경기 광명	경기 광명시 오리로856번길 8, 금봉빌딩 4층
+T	단지약방		
+T	에테르늄		
+T	종점행		
+T	히키코모리		
+T	HELL.O	헬로	
+T	RETURNS	리턴즈	
 S	셜록홈즈 구월인천점	셜록홈즈 구월인천점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=13
 A	인천 구월	인천 남동구 성말로 10, 효명프라자 5층
 T	던전을 부탁해		
@@ -243,6 +255,10 @@ T	파라오의 심판
 T	황금 감옥 : 와캄		
 S	셜록홈즈 뉴부천점	셜록홈즈 뉴부천점 부천	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=111
 A	경기 부천	경기 부천시 원미구 심곡동 383-5, 5층
+T	[프리미엄]소문 (70분)	소문	
+T	월간오컬트 : 마지막괴담		
+T	CRACK	크랙	
+T	HOUNDRED	하운드레드	
 T	MADEON (70분)	MADEON|마데온	
 T	XIAMEN	샤먼	
 S	셜록홈즈 대전둔산점	셜록홈즈 대전둔산점	https://sherlock-holmes.co.kr/reservation/index.php?sido=12&bno=115
@@ -333,6 +349,21 @@ T	라이트랠리
 T	무제		
 T	A TOY (테마 설명 필독)	A TOY|어 토이	
 T	WHO ARE U?	후 아 유|WHO ARE YOU	
+S	셜록홈즈 안산점	셜록홈즈 안산점 경기 안산	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=114
+A	경기 안산	경기 안산시 단원구 중앙대로 915, 월드코아빌딩 4층 13호
+T	[프리미엄]블록버스터	블록버스터	
+T	미궁속의 프롬프트		
+T	별의 이면		
+T	삼사라의 환생공방		
+T	수수께끼의 성		
+T	폭탄마 버니		
+S	셜록홈즈 용인역북점	셜록홈즈 용인역북점 경기 용인	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=112
+A	경기 용인	경기 용인시 처인구 명지로40번길 16, 3층
+T	그날 밤		
+T	여립		
+T	여행		
+T	패치워크		
+T	히어		
 S	셜록홈즈 잠실1호점	셜록홈즈 잠실1호점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=35
 A	서울 잠실	서울 송파구 백제고분로7길 19, 3, 4층
 T	무속인 살인사건		
