@@ -1,4 +1,4 @@
-V	29973746
+V	29973790
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 T	3318	삼삼일팔|3318 탈옥	
 T	매화		
@@ -77,9 +77,9 @@ T	퇴근길
 S	룸익스케이프 인디고블루점	룸익스케이프 인디고블루점 신촌	https://ex-cape.com/reservation
 T	플라이 미 투 더 문		
 T	홀리몰리, 몰 몰 몰!		
-S	룸즈에이 강남점	룸즈에이 강남점 강남	https://roomsa.co.kr/
+S	룸즈에이 강남점	룸즈에이 강남점 강남	https://roomsa.co.kr/reservation
 T	메가 게임		
-S	룸즈에이 대구스테이지점	룸즈에이 대구스테이지점 대구	https://roomsa.co.kr/
+S	룸즈에이 대구스테이지점	룸즈에이 대구스테이지점 대구	https://roomsa.co.kr/reservation
 T	우정게임		
 S	머더파커 건대1호점	머더파커 건대1호점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S6
 T	꽁노리		
@@ -319,7 +319,7 @@ T	나비효과
 T	링		
 T	아이엠		
 T	어느겨울밤2		
-T	제로		
+T	제로		https://m.booking.naver.com/booking/12/bizes/804167
 T	제로호텔L	제로호텔 엘	
 T	콜러		
 T	포레스트 (FORREST)	포레스트	
@@ -556,3 +556,6 @@ T	MISSING	미싱
 G	fantastrick.co.kr	path=/reserve	keep=theme	pay=30	pin=1	name=.rv-banner .rv-b-title b	pick=button[data-act=pick-theme]	month=.rcal-head b	next=button[data-act=cal-mon][data-d="1"]	prev=button[data-act=cal-mon][data-d="-1"]	cell=button[data-act=pick-date][data-date="{y}-{mm}-{dd}"]	off=.past	on=button.on[data-date="{y}-{mm}-{dd}"]	time=button.rv-slot[data-act=pick-time]	at=data-time	full=.full	busy=.rv-slot.wait	wait=900	shut=.rv-2col .notice.warn	hit=.rv-slot.on	done=.notice.ok
 G	xn--2e0b040a4xj.com	path=/reservation	keep=branch	day=date	block=section.res-item	name=.res-item-grp1 h2	time=.res-times li button
 G	nextedition.co.kr	path=/reservation/geondae-2/	here=1	block=article.reservation-theme-card	name=.reservation-theme-card__copy strong	cell=button[data-compact-date="{y}-{mm}-{dd}"] strong	off=[aria-disabled="true"] strong	on=button[data-compact-date="{y}-{mm}-{dd}"][aria-pressed="true"] strong	time=.reservation-slots button[data-theme-time]	at=data-time	full=[disabled],[data-slot-status="sold-out"],[data-slot-status="past"]
+G	zeroworldkorea.com	path=/layout/res/home.php	here=1	keep=go,s_subj,zizum_num	code=1	fresh=1	name=.themes-info__name	pick=.choice-themes__name	month=.calendar__year-pick,.calendar__month-pick	next=.calendar__arrow.next	prev=.calendar__arrow.prev	cell=.day_index a	off=.disable a	on=.day_index.is-active	time=.choice-time__time	full=.disable	hit=.choice-time__time.is-active
+G	roomsa.co.kr	path=/reservation	late=1	fresh=1	place=.store-tabs button	placed=.store-tabs button[aria-pressed="true"]	name=.selected-theme-heading strong	pick=.theme-select-button strong	month=.calendar-header strong	next=button[aria-label="다음 달"]	prev=button[aria-label="이전 달"]	cell=.calendar-grid button,.calendar-unavailable	off=.calendar-unavailable	on=.calendar-grid button[aria-pressed="true"]	time=.theme-slot-button	busy=.card-loading
+G	oasismuseum.com	path=/ticket	keep=id	day=date	pay=10	name=[id^="tm_name"]	time=button.room_btn	at=data-time	full=.btn-closed	busy=[id^="loading"]
