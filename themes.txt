@@ -1,4 +1,4 @@
-V	29974307
+V	29974316
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 L	37.25264	127.07439	
@@ -12,6 +12,10 @@ L	37.25275	127.07599
 T	그날의 함성		
 T	리포터	리포터 취재	
 T	워너비		
+S	괴담저장소 강남점	괴담저장소 강남점 강남	https://m.booking.naver.com/booking/12/bizes/1335513
+A	서울 강남	서울 강남구 역삼로3길 20-5, 지하 1층
+L	37.49800	127.02800	area
+T	제일기숙학원 성지순례	제일기숙학원	
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
 A	경기 안양 평촌	경기 안양시 동안구 평촌대로223번길 28, 에이스프라자 5층
 L	37.39114	126.95403	
@@ -407,6 +411,11 @@ T	95
 T	골드워쳐		
 T	오버드라이브		
 T	우당탕 해결사무소		
+S	셜록홈즈 부산기장정관점	셜록홈즈 부산기장정관점 부산	https://m.booking.naver.com/booking/12/bizes/1033386
+A	부산 기장	부산 기장군 정관읍 정관중앙로 45, 1309호
+L	35.24440	129.21890	area
+T	[프리미엄]유품정리사(90분)	유품정리사	https://m.booking.naver.com/booking/12/bizes/1033386/items/5487918
+T	[프리미엄]트라이앵글(90분)	트라이앵글	https://m.booking.naver.com/booking/12/bizes/1033386/items/5487893
 S	셜록홈즈 부천중동점	셜록홈즈 부천중동점 경기 부천 중동	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=104
 A	경기 부천 중동	경기 부천시 원미구 석천로183번길 11, 3층
 L	37.48680	126.76400	area
@@ -477,12 +486,12 @@ T	발사까지 59분 59초
 T	세계날씨본부		
 T	유작		
 T	인형의집		
-S	셜록홈즈 수원인계점	셜록홈즈 수원인계점	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=108
+S	셜록홈즈 수원인계점	셜록홈즈 수원인계점	https://m.booking.naver.com/booking/12/bizes/1734199
 A	경기 수원 인계	경기 수원시 팔달구 효원로265번길 41, 6층 601호
 L	37.26205	127.03080	road
 T	[프리미엄]아트마와 위대한 유산(70분)	아트마와 위대한 유산	
 T	그는 남쪽을 꿈꾸지 않았다.		
-T	기담 (RENEW)	기담	
+T	기담 (RENEW)	기담	https://m.booking.naver.com/booking/12/bizes/1734199/items/8048232
 T	라이트랠리		
 T	무제		
 T	A TOY (테마 설명 필독)	A TOY|어 토이	
