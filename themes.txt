@@ -1,4 +1,4 @@
-V	29973790
+V	29973807
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 T	3318	삼삼일팔|3318 탈옥	
 T	매화		
@@ -278,8 +278,8 @@ T	호텔:사라진 다이아몬드
 S	소우주 인계갤러리점	소우주 인계갤러리점 수원	https://m.booking.naver.com/booking/12/bizes/1475514
 T	갇힘의 미학	갇힘의미학	https://m.booking.naver.com/booking/12/bizes/1475514/items/7943064
 T	시간의 균열	시간의균열	https://m.booking.naver.com/booking/12/bizes/1475514/items/6975549
-S	숨바꼭질 2호점	숨바꼭질 2호점 광주	http://www.hideescape.com/layout/res/home.php?go=rev.make&s_zizum=2
-T	호렵 : 범의 탈을 쓴 여우	호렵	
+S	숨바꼭질 2호점	숨바꼭질 2호점 광주	https://m.booking.naver.com/booking/12/bizes/416289
+T	호렵 : 범의 탈을 쓴 여우	호렵	https://m.booking.naver.com/booking/12/bizes/416289/items/5471968
 S	신촌 나의신방	나의신방 신촌점 신촌	https://xn--910bj3tlmfz4e.com/layout/res/home.php?go=rev.make
 T	신촌성심병원		
 T	플로이드 호텔		
