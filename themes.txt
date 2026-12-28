@@ -1,87 +1,118 @@
-V	29974217
+V	29974221
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
+A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 T	3318	삼삼일팔|3318 탈옥	
 T	매화		
 T	수곡리		
 T	순백향		
 S	골든타임 이스케이프 2호점	골든타임 이스케이프 2호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=2
+A	경기 수원 영통	경기 수원시 영통구 청명남로34번길 3, 5층 501, 502, 503호
 T	그날의 함성		
 T	리포터	리포터 취재	
 T	워너비		
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
+A	경기 안양 평촌	
 T	산군토벌기	범계: 산군토벌기|범계 산군토벌기	https://m.booking.naver.com/booking/12/bizes/1564927/items/7525534
 T	WHAT A TRIP!	왓 어 트립|왓어트립	
 S	날마다 노는 학교	날마다 노는 학교 서초	https://m.booking.naver.com/booking/12/bizes/1611365
+A	서울 서초	
 T	You've got Mail	유브갓메일|유브 갓 메일|날마다노는학교	https://m.booking.naver.com/booking/12/bizes/1611365/items/7496646
 S	넥스트에디션 건대2호점	넥스트에디션 건대2호점 건대	https://nextedition.co.kr/reservation/geondae-2/
+A	서울 건대	서울 광진구 아차산로 192, 별관 2, 3층
 T	동화나라 수비대		
 T	빛을 구해줘		
 T	생존자	유명호 씨의 진술	
 T	커튼콜		
 T	Make-up	메이크업	
+S	뉴케이스 건대3호점	뉴케이스 건대3호점 건대 엑스케이프	https://xcape.kr/booking
+A	서울 건대	서울 광진구 아차산로 191, 지하 1층
+T	이름없는집		
+T	인지상점		
+T	침묵의 목격자		
 S	단편선 강남점	단편선 강남	https://www.dpsnnn.com/reserve_g
+A	서울 강남	서울 강남구 봉은사로4길 36, 운현빌딩 지하 1층 02호
 T	상자		
 T	행복		
 S	단편선 성수점	단편선 성수	https://dpsnnn-s.imweb.me/reserve_ss
+A	서울 성수	서울 성동구 아차산로 122, 백석빌딩 지하 1층
 T	문장		
 T	별		
 T	자격		
 T	쥐		
 S	더챕터 홍대점	더챕터 홍대점 홍대	https://m.booking.naver.com/booking/12/bizes/1473904
+A	서울 홍대	
 T	선택	Chapter 01|chapter 01 : 선택	https://m.booking.naver.com/booking/12/bizes/1473904/items/6973906
 S	둠이스케이프 1호점	둠이스케이프 1호점	https://doomescape.com/layout/res/home.php?go=rev.make&s_zizum=1
+A	인천 구월	인천 남동구 성말로13번길 15, 메인프라자 4층 402호
 T	기담정		
 T	나폴리탄		
 T	인앤아웃		
 T	Rendering	렌더링	
 S	둠이스케이프 2호점	둠이스케이프 2호점	https://doomescape.com/layout/res/home.php?go=rev.make&s_zizum=2
+A	인천 구월	인천 남동구 인하로507번길 18, 망고빌딩 5층
 T	디스토피아		
 T	운명		
 T	인바이트		
 T	죄		
 S	둠이스케이프 DTH점(부평)	둠이스케이프 DTH점(부평)	https://doomescape.com/layout/res/home.php?go=rev.make&s_zizum=3
+A	인천 부평	인천 부평구 부평문화로 75, 3, 4층
 T	스네어		
 T	슬래셔		
 T	언리얼		
 T	트리거		
 S	둠이스케이프 FEAR점	둠이스케이프 FEAR점(수원)	https://doomescape.com/layout/res/home.php?go=rev.make&s_zizum=4
+A	경기 수원 인계	경기 수원시 팔달구 효원로265번길 20, 2층
 T	데이투어		
 T	옵스큐라		
 T	허수아비		
 S	드림이스케이프 건대점	드림이스케이프 건대점 건대	https://m.booking.naver.com/booking/12/bizes/843881
+A	서울 건대	
 T	바야흐로, 여름이었다	여름이었다	https://m.booking.naver.com/booking/12/bizes/843881/items/6627331
 T	ALLTHEBOX PARADISE	올더박스 파라다이스|올더박스|올 더 박스 패러다이스	https://m.booking.naver.com/booking/12/bizes/843881/items/5294116
 S	딥띵커 다크	딥띵커 다크 홍대	https://deepthinker.co.kr/reservation/?loc=54
+A	서울 홍대	서울 마포구 와우산로 76, 3층
 T	클락아웃		
 T	편지		
 S	딥띵커 홍대점	딥띵커 홍대점 홍대	https://deepthinker.co.kr/reservation/?loc=24
+A	서울 홍대	서울 마포구 잔다리로 23, 4층
 T	옹이의 꿈		
 S	러시아워 시네마틱	러시아워 시네마틱 광주	https://m.booking.naver.com/booking/12/bizes/1370021
+A	광주	
 T	투스타		https://m.booking.naver.com/booking/12/bizes/1370021/items/7816995
 S	로드 유미플레이 1관	로드 유미플레이 1관 홍대	https://m.booking.naver.com/booking/12/bizes/1661745
+A	서울 홍대	
 T	INSANE	인세인	https://booking.naver.com/booking/12/bizes/1661745/items/7713929
 S	로드 유미플레이 2관	로드 유미플레이 2관 홍대	https://m.booking.naver.com/booking/12/bizes/1752702
+A	서울 홍대	
 T	REVIVER	리바이버	https://m.booking.naver.com/booking/12/bizes/1752702/items/8119273
 S	룸엘이스케이프 신림2호점	룸엘이스케이프 신림2호점 신림	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=6
+A	서울 신림	
 T	귀장고		
 S	룸엘이스케이프 신림3호점	룸엘이스케이프 신림3호점 신림	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=3
+A	서울 신림	
 T	FILTER(필터)	필터	
 S	룸엘이스케이프 신림점	룸엘이스케이프 신림점 신림	https://booking.naver.com/booking/12/bizes/164665
+A	서울 신림	
 T	아빠.. 어디가?		https://booking.naver.com/booking/12/bizes/164665/items/3191714
 T	악몽		https://booking.naver.com/booking/12/bizes/164665/items/2867985
 T	트레져헌터		https://booking.naver.com/booking/12/bizes/164665/items/2807684
 T	METRO	메트로	https://booking.naver.com/booking/12/bizes/164665/items/3216438
 S	룸엘이스케이프 홍대1호점	룸엘이스케이프 홍대1호점 홍대	https://www.roomlescape.com/home.php?go=rev.make&showroomSeq=2
+A	서울 홍대	
 T	베니		
 T	퇴근길		
 S	룸익스케이프 인디고블루점	룸익스케이프 인디고블루점 신촌	https://ex-cape.com/reservation
+A	서울 신촌	서울 서대문구 연세로5가길 21
 T	플라이 미 투 더 문		
 T	홀리몰리, 몰 몰 몰!		
 S	룸즈에이 강남점	룸즈에이 강남점 강남	https://roomsa.co.kr/reservation
+A	서울 강남	
 T	메가 게임		
 S	룸즈에이 대구스테이지점	룸즈에이 대구스테이지점 대구	https://roomsa.co.kr/reservation
+A	대구	
 T	우정게임		
 S	머더파커 건대1호점	머더파커 건대1호점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S6
+A	서울 건대	서울 광진구 아차산로 213, 지하 04, 05, 06호
 T	꽁노리		
 T	어은꿈이진루다		
 T	여행(70분 Premium)	여행	
@@ -89,49 +120,60 @@ T	우리 꼰대 진분홍
 T	음대출신 김수학		
 T	파커4(80분 Premium)	파커4	
 S	머더파커 건대2호점	머더파커 건대2호점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S8
+A	서울 건대	서울 광진구 동일로22길 68, 지하 1층
 T	그림가문		
 T	미로(me路)	미로	
 T	특수사건대응반		
 S	머더파커 잠실점	머더파커 잠실점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S11
+A	서울 잠실	서울 송파구 올림픽로32길 24, 4층
 T	두목 이스케이프(70분 Premium)	두목 이스케이프	
 T	정육각형(80분 Premium)	정육각형	
 T	집으로 가자 야호!(70분 Premium)	집으로 가자 야호!	
 S	머더파커 홍대1호점	머더파커 홍대1호점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S9
+A	서울 홍대	서울 마포구 서교동 405-13, 3층
 T	구둣방손님		
 T	밴드의 탄생		
 T	엠M(70분 혼방)	엠M	
 T	주마등		
 T	칠칠77(70분 프리미엄)	칠칠77	
 S	머더파커 WOW 잠실점	머더파커 WOW 잠실점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S14
+A	서울 잠실	서울 송파구 올림픽로32길 22-23, 지하 1층
 T	난 그저 여행만 했을 뿐인데.. 70분	난 그저 여행만 했을 뿐인데..	
 T	아틀라스(ATLAS) 70분	아틀라스	
 T	파커랜드 70분	파커랜드	
 T	G.A.S.A. 70분	G.A.S.A.|가사	
 S	머더파커 WOW 홍대점	머더파커 WOW 홍대점 서울	http://murderparker.com/sub_02/sub02_1.html?JIJEM=S13
+A	서울 홍대	서울 마포구 잔다리로6길 25, 재륜빌딩 3층
 T	선택받은 자60분	선택받은 자	
 T	하(HA) 60분	하	
 T	홈그라운드(Home Ground) 60분	홈그라운드	
 S	비트포비아 강남던전	비트포비아 던전 강남던전	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=2
+A	서울 강남	서울 강남구 강남대로84길 33, 대우디오빌플러스 지하 1층
 T	강남목욕탕		
 T	대호시장 살인사건		
 T	마음을 그려드립니다		
 T	LOST KINGDOM : 잊혀진 전설	로스트 킹덤|로스트 킹덤 잊혀진 전설	
 S	비트포비아 강남던전Ⅱ	비트포비아 던전 강남던전Ⅱ	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=4
+A	서울 강남	서울 강남구 테헤란로4길 32, 우정에쉐르1 지하 1층
 T	LOST KINGDOM2 : 대탐험의 시작	로스트 킹덤2|로스트 킹덤2 대탐험의 시작	
 T	MAYDAY	메이데이	
 S	비트포비아 던전101	비트포비아 던전 던전101	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=1
+A	서울 홍대	서울 마포구 와우산로 74, 2층
 T	전래동 자살사건		
 T	화생설화 : Blooming	블루밍|화생설화 블루밍	
 T	LET’S PLAY TOGETHER	렛츠 플레이 투게더	
 T	MST 엔터테인먼트	엠에스티 엔터테인먼트	
 S	비트포비아 던전루나(강남)	비트포비아 던전 던전루나(강남)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=6
+A	서울 강남	서울 강남구 강남대로94길 20, 삼오빌딩 지하 1층
 T	3일		
 T	검은 운명의 밤		
 S	비트포비아 던전스텔라(강남)	비트포비아 던전 던전스텔라(강남)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=9
+A	서울 강남	서울 강남구 테헤란로14길 34, 이지소울리더 지하 1층
 T	데스티니 앤드 타로		
 T	響 : 향	향	
 T	TIENTANG CITY	티엔탕 시티	
 S	비트포비아 서면던전 레드(부산)	비트포비아 던전 서면던전 레드(부산)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=10
+A	부산 서면	부산 부산진구 부전동 171, 5층
 T	고시원 살인사건		
 T	당감동 정육점		
 T	부적		
@@ -139,23 +181,28 @@ T	산장으로의 초대
 T	어느 수집가의 집		
 T	AMEN	아멘	
 S	비트포비아 서면던전(부산)	비트포비아 던전 서면던전(부산)	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=7
+A	부산 서면	부산 부산진구 동천로 66, 5층
 T	꿈의 공장 (부산 서면)	꿈의 공장	
 T	날씨의 신 (부산 서면)	날씨의 신	
 T	오늘 나는 (부산 서면)	오늘 나는	
 S	비트포비아 홍대던전	비트포비아 던전 홍대던전	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=3
+A	서울 홍대	서울 마포구 독막로3길 30, 지하 2층
 T	꿈의 공장 (홍대)	꿈의 공장	
 T	날씨의 신 (홍대)	날씨의 신	
 T	사라진 보물 : 대저택의 비밀		
 T	오늘 나는 (홍대)	오늘 나는	
 S	비트포비아 홍대던전Ⅲ	비트포비아 던전 홍대던전Ⅲ	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=5
+A	서울 홍대	서울 마포구 와우산로29길 21, 3층
 T	경성 연쇄실종사건		
 T	그달동네		
 T	이미지 세탁소		
 T	And I met E	앤드 아이 멧 이|앤 아이 멧 이	
 S	상상의문 수원점	상상의문 수원점 수원	https://xn--z92b74ha268d.com/layout/res/home.php?go=rev.make&s_zizum=5
+A	경기 수원 인계	경기 수원시 팔달구 인계로138번길 44, 4층
 T	영안실		
 T	혼숨		
 S	서울이스케이프룸 대구 동성로점	서울이스케이프룸 대구 동성로점 대구 동성로	https://www.seoul-escape.com/reservation?branch=4
+A	대구 동성로	대구 중구 동성로6길 52, 3, 4층
 T	만찬		
 T	엘리베이터		
 T	오모테나시		
@@ -164,18 +211,22 @@ T	춘단화	봄을 잘라낸 꽃
 T	카지노		
 T	파킹랏		
 T	팩토리		
-S	서울이스케이프룸 리틀보이	서울이스케이프룸 리틀보이 홍대	https://www.seoul-escape.com/reservation?branch=9
+S	서울이스케이프룸 리틀보이	서울이스케이프룸 리틀보이 대구 동성로	https://www.seoul-escape.com/reservation?branch=9
+A	대구 동성로	대구 중구 동성로3길 68, 4층
 T	박스오피스		
 T	신스틸러		
 S	서울이스케이프룸 부산 서면점	서울이스케이프룸 부산 서면점 부산 서면	https://www.seoul-escape.com/reservation?branch=6
+A	부산 서면	부산 부산진구 서전로10번길 61, 쥬디스태화신관 3층
 T	404호 살인사건		
 T	알카트라즈 지하감옥		
 T	유러피안 스파이		
 T	죽음을 부르는 재즈바		
 T	회장님의 서재		
 S	서울이스케이프룸 홍대점	서울이스케이프룸 홍대점 홍대	https://www.seoul-escape.com/reservation?branch=1
+A	서울 홍대	서울 마포구 와우산로17길 11, 코스모스빌딩 3층
 T	오시리스		
 S	셜록홈즈 구월인천점	셜록홈즈 구월인천점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=13
+A	인천 구월	인천 남동구 성말로 10, 효명프라자 5층
 T	던전을 부탁해		
 T	사라민		
 T	좀비여친		
@@ -183,6 +234,7 @@ T	지옥의 라이더
 T	파란지붕집		
 T	호텔:사라진 다이아몬드		
 S	셜록홈즈 노원점	셜록홈즈 노원점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=48
+A	서울 노원	서울 노원구 노해로81길 12-20, 민진빌딩 5층
 T	도둑들		
 T	미녀와야수2		
 T	스토커		
@@ -190,25 +242,30 @@ T	지프리트의 심장
 T	파라오의 심판		
 T	황금 감옥 : 와캄		
 S	셜록홈즈 뉴부천점	셜록홈즈 뉴부천점 부천	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=111
+A	경기 부천	경기 부천시 원미구 심곡동 383-5, 5층
 T	MADEON (70분)	MADEON|마데온	
 T	XIAMEN	샤먼	
 S	셜록홈즈 대전둔산점	셜록홈즈 대전둔산점	https://sherlock-holmes.co.kr/reservation/index.php?sido=12&bno=115
+A	대전 둔산	대전 서구 대덕대로185번길 23, 4층
 T	개구리괴담		
 T	백스테이지		
 T	안치실		
 T	엘리멘탈		
 T	침프프로젝트		
 S	셜록홈즈 대전은행점	셜록홈즈 대전은행점	https://sherlock-holmes.co.kr/reservation/index.php?sido=12&bno=103
+A	대전 은행동	대전 중구 대종로488번길 42, 2층
 T	리버스 1부-결과		
 T	리버스 2부-되감기		
 T	어느날알바를마치고집에왔는데돈도없고밥도없고공모전엔또떨어져서진짜답도없고있는게아무것도없네하고감성에젖다가자려고했는데갑자기모니터에서...		
 S	셜록홈즈 대학로점	셜록홈즈 대학로점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=88
+A	서울 대학로	서울 종로구 대학로10길 5, 4층
 T	드림 인베이더(대학로ver)	드림 인베이더	
 T	무속인 살인사건(대학로)	무속인 살인사건	
 T	미녀와야수(대학로)	미녀와야수	
 T	위험한 레시피(대학로)	위험한 레시피	
 T	혼:원혼의저주 (대학로)	혼:원혼의저주	
 S	셜록홈즈 모란점	셜록홈즈 모란점 성남	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=117
+A	경기 성남 모란	경기 성남시 중원구 광명로 31, 휴먼팰리스 3층 304, 305, 306호
 T	당신의 사연이 도착했습니다		
 T	무명리		
 T	사라진 열쇠공		
@@ -218,6 +275,7 @@ T	정의
 T	제노플로라		
 T	FIND KEY	파인드 키	
 S	셜록홈즈 부평2호점	셜록홈즈 부평2호점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=101
+A	인천 부평	인천 부평구 시장로 19, 로터스프라자 7층
 T	[프리미엄]스탕달 신드롬	스탕달 신드롬	
 T	꿈사탕(60분)	꿈사탕	
 T	데스게임:벼랑 끝에 선 자들(50분)	데스게임:벼랑 끝에 선 자들	
@@ -225,6 +283,7 @@ T	제4구역(50분)	제4구역
 T	프로젝트 루나(60분)	프로젝트 루나	
 T	RE:PEAT(65분)	RE:PEAT|리피트	
 S	셜록홈즈 부평점	셜록홈즈 부평점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=45
+A	인천 부평	인천 부평구 부평문화로 77, 3층
 T	[프리미엄] 나쁜놈 나쁜놈 나쁜놈	나쁜놈 나쁜놈 나쁜놈	
 T	[프리미엄]펜타킬(70분)	펜타킬	
 T	수상한형제들		
@@ -232,11 +291,13 @@ T	이상한 나라의 초대 [부평] (50분)	이상한 나라의 초대
 T	지하감옥		
 T	혼:원혼의저주		
 S	셜록홈즈 성신여대점	셜록홈즈 성신여대점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=54
+A	서울 성신여대	서울 성북구 동선동1가 87, 4층
 T	보헤미아 왕국의 스캔들		
 T	빛과 그림자:화이트의죽음2		
 T	크라임씬		
 T	호텔:사라진 다이아몬드		
 S	셜록홈즈 송도트리플점	셜록홈즈 송도트리플점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=105
+A	인천 송도	인천 연수구 송도과학로16번길 33-4, D동 204, 205호
 T	납치(Available in English)	납치	
 T	쉿!		
 T	절대로클릭금지		
@@ -245,6 +306,7 @@ T	학교괴담_삼거리고등학교의비밀
 T	회사원(Available in English)	회사원	
 T	Club데쓰포우(Available in English)	Club데쓰포우|클럽데쓰포우|클럽데스포우	
 S	셜록홈즈 수원역2호점	셜록홈즈 수원역2호점	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=113
+A	경기 수원역	경기 수원시 팔달구 향교로 18-1, 2, 3층
 T	[프리미엄]비밀번호 찾기(70분)	비밀번호 찾기	
 T	402호 병실		
 T	고서연전		
@@ -254,6 +316,7 @@ T	인생은 실전이다 종만아
 T	제4창고에서의 탈출		
 T	ASDF	에이에스디에프	
 S	셜록홈즈 수원역점	셜록홈즈 수원역점	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=100
+A	경기 수원역	경기 수원시 팔달구 향교로 9, 3층
 T	022		
 T	1980 레트로게임룸		
 T	괴담수집가_김민지괴담		
@@ -262,6 +325,7 @@ T	세계날씨본부
 T	유작		
 T	인형의집		
 S	셜록홈즈 수원인계점	셜록홈즈 수원인계점	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=108
+A	경기 수원 인계	경기 수원시 팔달구 인계동 1043-9, 6층
 T	[프리미엄]아트마와 위대한 유산(70분)	아트마와 위대한 유산	
 T	그는 남쪽을 꿈꾸지 않았다.		
 T	기담 (RENEW)	기담	
@@ -270,6 +334,7 @@ T	무제
 T	A TOY (테마 설명 필독)	A TOY|어 토이	
 T	WHO ARE U?	후 아 유|WHO ARE YOU	
 S	셜록홈즈 잠실1호점	셜록홈즈 잠실1호점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=35
+A	서울 잠실	서울 송파구 백제고분로7길 19, 3, 4층
 T	무속인 살인사건		
 T	미대교수의 비밀		
 T	빛과 그림자		
@@ -278,55 +343,92 @@ T	웨딩크루즈 살인사건
 T	위험한 레시피		
 T	학교괴담 태훈이의 죽음		
 S	셜록홈즈 잠실새내점	셜록홈즈 잠실새내점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=107
+A	서울 잠실새내	서울 송파구 잠실동 191-1, 2층
 T	끝... 그리고 (65분)	끝... 그리고	
 T	도망친 곳에 낙원은 없다 (70분)	도망친 곳에 낙원은 없다	
 T	아내, 유하린 37세 (70분)	아내, 유하린 37세	
 S	셜록홈즈 종각점	셜록홈즈 종각점 서울	https://sherlock-holmes.co.kr/reservation/index.php?sido=1&bno=69
+A	서울 종각	서울 종로구 삼일대로17길 17, 4층
 T	빛과 그림자:화이트의죽음2		
 T	숙제		
 T	죽음의 신		
 T	프로젝트:노아		
 T	호텔:사라진 다이아몬드		
 S	소우주 인계갤러리점	소우주 인계갤러리점 수원	https://m.booking.naver.com/booking/12/bizes/1475514
+A	경기 수원 인계	
 T	갇힘의 미학	갇힘의미학	https://m.booking.naver.com/booking/12/bizes/1475514/items/7943064
 T	시간의 균열	시간의균열	https://m.booking.naver.com/booking/12/bizes/1475514/items/6975549
 S	숨바꼭질 2호점	숨바꼭질 2호점 광주	https://m.booking.naver.com/booking/12/bizes/416289
+A	광주	
 T	호렵 : 범의 탈을 쓴 여우	호렵	https://m.booking.naver.com/booking/12/bizes/416289/items/5471968
 S	신촌 나의신방	나의신방 신촌점 신촌	https://xn--910bj3tlmfz4e.com/layout/res/home.php?go=rev.make
+A	서울 신촌	서울 서대문구 연세로5가길 8-3, 3층
 T	신촌성심병원		
 T	플로이드 호텔		
 T	Chaser:한마음 폐공장	체이서	
 T	Hanna Is Fired[한나는 해고됐어]	한나는 해고됐어|한나 이즈 파이어드	
 S	싸인이스케이프 강남시티점	싸인이스케이프 강남시티점 서울	http://www.signescape.com/sub/sub03_1.html?R_JIJEM=S6
+A	서울 강남	서울 강남구 강남대로94길 67, 도연빌딩 지하 1층
 T	러너웨이		
 T	EXPRESS	익스프레스	
 T	MUST	머스트	
 S	싸인이스케이프 성대역점	싸인이스케이프 성대역점 수원	http://www.signescape.com/sub/sub03_1.html?R_JIJEM=S2
+A	경기 수원 성대역	경기 수원시 장안구 서부로2123번길 17, 3층
 T	각성(Awakening)	각성	
 T	고시텔(3층)	고시텔	
 T	우울증(Depression)	우울증	
 T	인턴(Intern)	인턴	
 T	자멜신부의 비밀		
 S	싸인이스케이프 홍대(상수점)	싸인이스케이프 홍대(상수점) 서울	http://www.signescape.com/sub/sub03_1.html?R_JIJEM=S7
+A	서울 홍대	서울 마포구 와우산로 65
 T	원티드		
 S	싸인이스케이프 홍대점	싸인이스케이프 홍대점 서울	http://www.signescape.com/sub/sub03_1.html?R_JIJEM=S5
+A	서울 홍대	서울 마포구 와우산로 65, 6층
 T	거상		
 T	졸업		
 T	하이팜		
+S	엑스케이프 강남점	엑스케이프 강남점 강남	https://xcape.kr/booking
+A	서울 강남	서울 강남구 봉은사로2길 16, 현도빌딩 지하 1층
+T	기억의 틈		
+T	수취인초대		
+T	제3표류도		
+S	엑스케이프 건대1호점	엑스케이프 건대1호점 건대	https://xcape.kr/booking
+A	서울 건대	서울 광진구 동일로 112, 지하 1층
+T	501동 사람들		
+T	숨바꼭질		
+T	이도공간		
+T	짜불성설		
+S	엑스케이프 수원점	엑스케이프 수원점 수원 수원시청 인계	https://xcape.kr/booking
+A	경기 수원 인계	경기 수원시 팔달구 효원로265번길 40, 4층
+T	501동사람들		
+T	기묘한날개짓		
+T	숨바꼭질		
+T	인지상점		
+T	제물의 밤		
+S	엑스크라임 건대2호점	엑스크라임 건대2호점 건대 엑스케이프	https://xcape.kr/booking
+A	서울 건대	서울 광진구 아차산로29길 38, 지하 1층
+T	베다바리		
+T	운필귀정		
+T	청림맨션		
 S	오늘의 한 페이지 강남점	오늘의 한 페이지 강남점 강남	https://page-today.co.kr/
+A	서울 강남	
 T	용하다 용해!! 용팔도령	용팔도령	
 S	오아시스뮤지엄	오아시스뮤지엄	https://oasismuseum.com/ticket
 T	4 SUM 1	포 썸 원|포 섬 원	https://oasismuseum.com/ticket?id=15
 S	오아시스뮤지엄 신촌점	오아시스뮤지엄 신촌점 신촌	https://oasismuseum.com/ticket
+A	서울 신촌	
 T	콜렉터 하우스		https://oasismuseum.com/ticket?id=17
 S	오아시스뮤지엄 홍대점	오아시스뮤지엄 홍대점 홍대	https://oasismuseum.com/ticket
+A	서울 홍대	서울 마포구 독막로9길 18, 지하
 T	미씽 삭스 미스터리		https://oasismuseum.com/ticket?id=5
 T	배드 타임 (BÆD TIME)	BAED TIME|배드타임	https://oasismuseum.com/ticket?id=6
 T	업사이드 다운		https://oasismuseum.com/ticket?id=1
 T	하이 맥스 (HIGH MAX)	하이맥스	https://oasismuseum.com/ticket?id=8
 S	이머시브스튜디오 홍대2극장	이머시브스튜디오 홍대2극장 홍대	https://m.booking.naver.com/booking/12/bizes/1677218
+A	서울 홍대	
 T	BLACK MUSE	블랙뮤즈|블랙 뮤즈	https://m.booking.naver.com/booking/12/bizes/1677218/items/7772044
 S	제로월드 강남점	제로월드 강남점 강남	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=4
+A	서울 강남	서울 서초구 서초대로72길 40, 지하 1층
 T	나비효과		
 T	링		
 T	아이엠		
@@ -338,6 +440,7 @@ T	포레스트 (FORREST)	포레스트
 T	헐!		
 T	DONE	던	
 S	제로월드 김포본점	제로월드 김포본점 김포	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=1
+A	경기 김포	경기 김포시 김포한강9로75번길 180, 두원타워 405, 406호
 T	검은사원 SE		
 T	복희네 사진관 SE		
 T	성역전설		
@@ -350,16 +453,19 @@ T	피노키오 대탈출
 T	해리포터의 모험 SE : 마법모자의 위기		
 T	FEAR	피어	
 S	제로월드 다이브 건대점	제로월드 다이브 건대점 건대	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=B&zizum_num=2
+A	서울 건대	서울 광진구 아차산로26길 22, 지하 1층
 T	오르골 (ORGEL)		
 T	인터뷰 (INTERVIEW)		
 T	타쿠의 심야괴담		
 S	제로월드 홍대점	제로월드 홍대점 홍대	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=5
+A	서울 홍대	서울 마포구 잔다리로6길 20-9, 지하 2층
 T	깜방탈출		
 T	사랑...하는...감?		
 T	층간소음		
 T	ALIVE	얼라이브|어라이브	
 T	NOX	녹스	
 S	지구별방탈출 대구점	지구별방탈출 대구점 대구 동성로	https://www.xn--2e0b040a4xj.com/reservation?branch=1
+A	대구 동성로	대구 중구 동성로 15-1, 3~5층
 T	너의 겨울은 가고, 봄은 온다		
 T	단디해라		
 T	만월 <<꿈을 훔치는 요괴>>		
@@ -368,6 +474,7 @@ T	우리 아빠
 T	잉카		
 T	펭귄키우기		
 S	지구별방탈출 홍대라스트시티점	지구별방탈출 홍대라스트시티점 홍대	https://www.xn--2e0b040a4xj.com/reservation?branch=4
+A	서울 홍대	서울 마포구 홍익로 10, 서교푸르지오 상가 지하 2층
 T	라스트코어		
 T	멸종위기종 탐사대		
 T	섀도우		
@@ -377,6 +484,7 @@ T	카부트
 T	纹身(문신)	문신	
 T	alone(얼론)	얼론	
 S	지구별방탈출 홍대어드벤처점	지구별방탈출 홍대어드벤처점 홍대	https://www.xn--2e0b040a4xj.com/reservation?branch=2
+A	서울 홍대	서울 마포구 와우산로21길 31, 3층
 T	미스터리		
 T	아몬 : 새벽을 여는 소년		
 T	잔향		
@@ -384,15 +492,20 @@ T	지난날을 잊었다
 T	퀘스트 : 여정의 시작		
 T	PINOCCHIO(피노키오)		
 S	지구별방탈출 홍대픽처스점	지구별방탈출 홍대픽처스점 홍대	https://www.xn--2e0b040a4xj.com/reservation?branch=5
+A	서울 홍대	서울 마포구 양화로 156, LG팰리스빌딩 지하 2층 214, 219, 220, 221호
 T	헌터		
 S	찰리이스케이프 1호점	찰리이스케이프 1호점 잠실	https://m.booking.naver.com/booking/12/bizes/1105850
+A	서울 잠실	
 T	퀴즈카페	퀴즈카페 1|퀴즈카페1	https://m.booking.naver.com/booking/12/bizes/1105850/items/5739089
 S	찰리이스케이프 2호점	찰리이스케이프 2호점 잠실	https://m.booking.naver.com/booking/12/bizes/1585385
+A	서울 잠실	
 T	퀴즈카페2	퀴즈카페 2	https://m.booking.naver.com/booking/12/bizes/1585385/items/7411891
 S	채널27 버터플라이점	채널27 버터플라이점 홍대	https://m.booking.naver.com/booking/12/bizes/1498729
+A	서울 홍대	
 T	붐붐박사의 폭죽놀이 유토피아	붐붐박사	https://m.booking.naver.com/booking/12/bizes/1498729/items/7193259
 T	사요나라, 세이코!	사요나라 세이코|세이코	
 S	코드케이 강남점	코드케이 강남점 서울	https://www.code-k.co.kr/sub/code_sub04_1.html?R_JIJEM=S1
+A	서울 강남	서울 강남구 봉은사로2길 31, 지하 1층
 T	504호		
 T	감옥탈출		
 T	기술자들		
@@ -409,54 +522,67 @@ T	좀비 90일후
 T	충무공 이순신		
 T	테러리스트		
 S	코드케이 구월점	코드케이 구월점 인천	https://www.code-k.co.kr/sub/code_sub04_1.html?R_JIJEM=S2
+A	인천 구월	인천 남동구 구월동 1467-1, 5층
 T	감옥탈출		
 T	납치 (2인전용)	납치	
 T	미스터리 거울의 방 (3인이상) -15세 이상-	미스터리 거울의 방	
 T	좀비 90일후		
 T	충무공 이순신		
 S	코드케이 홍대점	코드케이 홍대점 서울	https://www.code-k.co.kr/sub/code_sub04_1.html?R_JIJEM=S3
+A	서울 홍대	서울 마포구 상수동 86-22, 3층
 T	꼬레아 우라 A		
 T	꼬레아 우라 B		
 S	클레버타운 신촌점	클레버타운 신촌점	https://clevertown.co.kr/layout/res/home.php?go=rev.make&s_zizum=1
+A	서울 신촌	서울 서대문구 연세로 30, 4층
 T	가암성당		
 T	난 너의 보이		
 T	심야성당		
 T	좌뇌우뇌연구소(문제방)	좌뇌우뇌연구소	
 S	키앤노크 의정부점	키앤노크 의정부점 의정부	https://m.booking.naver.com/booking/12/bizes/1743732
+A	경기 의정부	
 T	Ms. Intelligence	미스 인텔리전스|미스인텔리전스	https://m.booking.naver.com/booking/12/bizes/1743732/items/8126482
 S	키이스케이프 강남점	키이스케이프 강남점	https://keyescape.com/reservation1.php?zizum_num=3
+A	서울 강남	
 T	그카지말라캤자나		
 T	살랑살랑연구소		
 T	월야애담-영문병행표기	월야애담	
 S	키이스케이프 더오름	키이스케이프 더오름	https://keyescape.com/reservation1.php?zizum_num=14
+A	서울 강남	
 T	네드		
 T	엔제리오		
 S	키이스케이프 메모리컴퍼니	키이스케이프 메모리컴퍼니	https://keyescape.com/reservation1.php?zizum_num=18
+A	서울 강남	
 T	FILM BY BOB	필름 바이 밥|밥	
 T	FILM BY EDDY	필름 바이 에디|에디	
 T	FILM BY STEVE	필름 바이 스티브|스티브	
 S	키이스케이프 백산방역	키이스케이프 백산방역	https://keyescape.com/reservation1.php?zizum_num=31
+A	서울 홍대	
 T	미명도감: 이어도사나		
 T	미명도감: 최초의 어둑시니		
 S	키이스케이프 부산점	키이스케이프 부산점	https://keyescape.com/reservation1.php?zizum_num=9
+A	부산	
 T	난쟁이의 장난-영문병행표기	난쟁이의 장난	
 T	셜록 죽음의 전화		
 T	신비의숲 고대마법의 비밀		
 T	정신병동		
 T	파파라치		
 S	키이스케이프 에버랜드	키이스케이프 에버랜드	https://www.everland.com/everland/map/01/01/H100V06093?alarm=true
+A	경기 용인	
 T	Memory of Poppy	메모리카니발 파피|메모리카니발 Poppy|파피|메모리 오브 파피	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000028&high_menu_id=0102&forward_method=getProduct
 T	Memory of Ricky	메모리카니발 리키|메모리카니발 Ricky|리키|메모리 오브 리키	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000031&high_menu_id=0102&forward_method=getProduct
 T	Memory of Tony	메모리카니발 토니|메모리카니발 Tony|토니|메모리 오브 토니	https://reservation.everland.com/web/el.do?method=getProduct&top_menu_id=01&visit_date=&menu_id=01020400000000000030&high_menu_id=0102&forward_method=getProduct
 S	키이스케이프 우주라이크	키이스케이프 우주라이크	https://keyescape.com/reservation1.php?zizum_num=16
+A	서울 강남	
 T	US	어스	
 T	WANNA GO HOME	워너 고 홈	
 S	키이스케이프 전주점	키이스케이프 전주점	https://keyescape.com/reservation1.php?zizum_num=7
+A	전북 전주	
 T	사라진 목격자		
 T	살랑살랑연구소		
 T	월야애담-영문병행표기	월야애담	
 T	혜화잡화점		
 S	키이스케이프 홍대점	키이스케이프 홍대점	https://keyescape.com/reservation1.php?zizum_num=10
+A	서울 홍대	
 T	고백		
 T	삐릿-뽀		
 T	홀리데이		
@@ -465,17 +591,21 @@ T	괴록
 T	투투 어드벤쳐		
 T	AYAKO	아야코	
 S	키이스케이프 LOG_IN 1	키이스케이프 LOG_IN 1	https://keyescape.com/reservation1.php?zizum_num=19
+A	서울 강남	
 T	머니머니패키지		
 T	FOR FREE	포 프리	
 S	키이스케이프 LOG_IN 2	키이스케이프 LOG_IN 2	https://keyescape.com/reservation1.php?zizum_num=20
+A	서울 강남	
 T	A GENTLE MONDAY	어 젠틀 먼데이	
 T	BACK TO THE SCENE+	백 투 더 씬|백 투 더 신	
 T	NOT MONKEY PROJECT	낫 몽키 프로젝트	
 S	키이스케이프 STATION	키이스케이프 STATION	https://keyescape.com/reservation1.php?zizum_num=22
+A	서울 강남	
 T	내 방		
 T	머니머니부동산		
 T	NOSTALGIA VISTA	노스탤지어 비스타|노스텔지어 비스타|노스텔지아 비스타	
 S	티켓투이스케이프 홍대	티켓투이스케이프 홍대	https://m.booking.naver.com/booking/12/bizes/1465742
+A	서울 홍대	
 T	364일		https://m.booking.naver.com/booking/12/bizes/1465742/items/6974721
 T	갤럭시 익스프레스	갤럭시익스프레스	https://m.booking.naver.com/booking/12/bizes/1465742/items/6939701
 T	게임의 법칙	게임의법칙	https://m.booking.naver.com/booking/12/bizes/1465742/items/6974789
@@ -492,58 +622,75 @@ T	HELLO, PRAY	헬로 프레이|HELLO PRAY	https://m.booking.naver.com/booking/12
 T	SCENE BEHIND THE SIN	씬 비하인드 더 씬	https://m.booking.naver.com/booking/12/bizes/1465742/items/6974601
 T	The Way Out	더 웨이 아웃|더웨이아웃	https://m.booking.naver.com/booking/12/bizes/1465742/items/6947817
 S	판타스트릭 1호점	판타스트릭 1호점 강남	https://fantastrick.co.kr/reserve
+A	서울 강남	서울 서초구 강남대로79길 39, 지하 1층
 T	태초의 신부	이브 프로젝트	https://fantastrick.co.kr/reserve?theme=firstfoundbride
 S	판타스트릭 2호점	판타스트릭 2호점 강남	https://fantastrick.co.kr/reserve
+A	서울 강남	
 T	사자의 서	북 오브 두아트|Book of Duat	https://fantastrick.co.kr/reserve?theme=bookofduat
 S	판타스트릭 TGC점	판타스트릭 TGC점 강남	https://fantastrick.co.kr/reserve
+A	서울 강남	서울 서초구 강남대로83길 34, 지하 1층
 T	락다운시티		https://fantastrick.co.kr/reserve?theme=ldc
 T	시간의 영속성		https://fantastrick.co.kr/reserve?theme=time
 S	포인트나인 강남점	포인트나인 강남점	https://point-nine.com/layout/res/home.php?go=rev.make&s_zizum=1
+A	서울 강남	서울 강남구 역삼동 618-3, 지하 1층
 T	EP1 : 시간이 멈춘 마을		
 T	EP2 : 열쇠공의 이중생활		
 T	EP3 : 눈 먼 귀금속상인의 후회		
 T	EP4 : 주인 없는 낡은 서점		
 S	포인트나인 건대점	포인트나인 건대점	https://point-nine.com/layout/res/home.php?go=rev.make&s_zizum=5
+A	서울 건대	서울 광진구 화양동 11-7, 3층
 T	ALBA	알바	
 T	Jack in the Show	잭 인 더 쇼	
 T	RETURN	리턴	
 S	포인트나인 홍대점	포인트나인 홍대점	https://point-nine.com/layout/res/home.php?go=rev.make&s_zizum=6
+A	서울 홍대	서울 마포구 독막로7길 40, 지하 1층
 T	LISTEN	리슨	
 T	SILENT	사일런트	
 S	프랭크의 골동품가게	프랭크의 골동품가게 강남	https://thefrank.co.kr/layout/res/home.php?go=rev.make
+A	서울 강남	서울 강남구 역삼동 817-22, 3층
 T	Brooklyn My Love	브루클린 마이 러브	
 T	My Private Heaven	마이 프라이빗 헤븐	
 T	Plan to save my dear	플랜 투 세이브 마이 디어	
 S	플레이33 건대점	플레이33 건대점	https://play33.kr/reservation?branch=1
+A	서울 건대	서울 광진구 자양동 13-3, 지하 1층
 T	그 날		
 T	다이얼		
 T	목격자		
 S	플레이33 대전점	플레이33 대전점	https://play33.kr/reservation?branch=5
+A	대전 은행동	대전 중구 중앙로164번길 17, 지하 1층
 T	강천여자고등학교		
 T	우울해서 빵 샀어		
 T	자각몽(自覺夢)	자각몽	
 T	좌충우돌 꼬마마법사		
 T	I am Still Here, ELLEN	아이 엠 스틸 히어 엘렌|엘렌	
 S	플레이33 수원점	플레이33 수원점	https://play33.kr/reservation?branch=7
+A	경기 수원 인계	경기 수원시 팔달구 인계로138번길 36, 2층
 T	기억 : 끝나지 않을 꿈		
 T	학부모 보호구역 : CLASSIFIED	학부모 보호구역 클래시파이드	
 S	플레이33 티켓투점	플레이33 티켓투점	https://play33.kr/reservation?branch=8
+A	서울 홍대	서울 마포구 와우산로29가길 83, 5층
 T	일심여관		
 S	플레이33 홍대점	플레이33 홍대점	https://play33.kr/reservation?branch=4
+A	서울 홍대	서울 마포구 와우산로21길 36-8, 레디안트 3층
 T	피안화		
 S	홍대 토끼굴	토끼굴 홍대점 홍대	https://www.rabbitholeescape.co.kr/reservation?branch=1
+A	서울 홍대	서울 마포구 와우산로 122, 지하 1층
 T	두껍아 두껍아 헌집줄게 새집다오	두껍아	
 T	행운만물상		
 S	황금열쇠 강남점(타임스퀘어)	황금열쇠 강남점(타임스퀘어)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=5
+A	서울 강남	
 T	섬 : 잊혀진 이야기		
 T	NOMON : THE ORDEAL	노몬 디 오딜|노몬 더 오딜	
 S	황금열쇠 강남점(플라워로드)	황금열쇠 강남점(플라워로드)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=6
+A	서울 강남	
 T	ANOTHER	어나더	
 T	BACK화점	백화점	
 S	황금열쇠 건대점	황금열쇠 황금열쇠 방탈출카페 건대점	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=7
+A	서울 건대	
 T	fl[ae]sh	플래시|플래쉬|플레시	
 T	NOW HERE	나우 히어	
 S	황금열쇠 대구동성로2호점(더킹)	황금열쇠 대구동성로2호점(더킹)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=11
+A	대구 동성로	
 T	2Ways	투 웨이즈|투 웨이스	
 T	냥탐정 셜록캣		
 T	다시, 너에게		
@@ -553,16 +700,19 @@ T	HEAVEN	헤븐
 T	LAST	라스트	
 T	PILGRIM	필그림	
 S	황금열쇠 대구동성로점(본점)	황금열쇠 대구동성로점(본점)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=1
+A	대구 동성로	
 T	가이아 기적의땅		
 T	경산		
 T	타임스틸러		
 T	JAIL.O	제일오|제일로|자일로	
 T	X됐다	엑스됐다	
 S	황금열쇠 아케이드 천안점	황금열쇠 황금열쇠 아케이드 천안점	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=12
+A	충남 천안	
 T	(주)저세상		
 T	괴물		
 T	THE R?DDLE	더 리들|THE RIDDLE	
 S	히든스위치 홍대점	히든스위치 홍대점 홍대	https://m.booking.naver.com/booking/13/bizes/324554
+A	서울 홍대	
 T	AUDREY	오드리	
 T	MISSING	미싱	
 G	fantastrick.co.kr	path=/reserve	keep=theme	pay=30	pin=1	name=.rv-banner .rv-b-title b	pick=button[data-act=pick-theme]	month=.rcal-head b	next=button[data-act=cal-mon][data-d="1"]	prev=button[data-act=cal-mon][data-d="-1"]	cell=button[data-act=pick-date][data-date="{y}-{mm}-{dd}"]	off=.past	on=button.on[data-date="{y}-{mm}-{dd}"]	time=button.rv-slot[data-act=pick-time]	at=data-time	full=.full	busy=.rv-slot.wait	wait=900	shut=.rv-2col .notice.warn	hit=.rv-slot.on	done=.notice.ok
@@ -571,3 +721,4 @@ G	nextedition.co.kr	path=/reservation/geondae-2/	here=1	block=article.reservatio
 G	zeroworldkorea.com	path=/layout/res/home.php	here=1	keep=go,s_subj,zizum_num	code=1	fresh=1	name=.themes-info__name	pick=.choice-themes__name	month=.calendar__year-pick,.calendar__month-pick	next=.calendar__arrow.next	prev=.calendar__arrow.prev	cell=.day_index a	off=.disable a	on=.day_index.is-active	time=.choice-time__time	full=.disable	hit=.choice-time__time.is-active
 G	roomsa.co.kr	path=/reservation	late=1	fresh=1	place=.store-tabs button	placed=.store-tabs button[aria-pressed="true"]	name=.selected-theme-heading strong	pick=.theme-select-button strong	month=.calendar-header strong	next=button[aria-label="다음 달"]	prev=button[aria-label="이전 달"]	cell=.calendar-grid button,.calendar-unavailable	off=.calendar-unavailable	on=.calendar-grid button[aria-pressed="true"]	time=.theme-slot-button	busy=.card-loading
 G	oasismuseum.com	path=/ticket	keep=id	day=date	pay=10	block=#step1 .col-lg-6	name=[id^="tm_name"]	time=button.room_btn	at=data-time	full=.btn-closed	busy=[id^="loading"]
+G	xcape.kr	path=/booking	far=14	place=button.branch-chip[role="radio"]	placed=button.branch-chip[role="radio"][aria-checked="true"]	block=section.scroll-mt-28	name=h3 .truncate	cell=button[role="option"] .font-mono	on=button[role="option"][aria-selected="true"] .font-mono	time=.grid > button
