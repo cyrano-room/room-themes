@@ -1,4 +1,4 @@
-V	29973826
+V	29974217
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 T	3318	삼삼일팔|3318 탈옥	
 T	매화		
@@ -189,6 +189,9 @@ T	스토커
 T	지프리트의 심장		
 T	파라오의 심판		
 T	황금 감옥 : 와캄		
+S	셜록홈즈 뉴부천점	셜록홈즈 뉴부천점 부천	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=111
+T	MADEON (70분)	MADEON|마데온	
+T	XIAMEN	샤먼	
 S	셜록홈즈 대전둔산점	셜록홈즈 대전둔산점	https://sherlock-holmes.co.kr/reservation/index.php?sido=12&bno=115
 T	개구리괴담		
 T	백스테이지		
@@ -205,6 +208,15 @@ T	무속인 살인사건(대학로)	무속인 살인사건
 T	미녀와야수(대학로)	미녀와야수	
 T	위험한 레시피(대학로)	위험한 레시피	
 T	혼:원혼의저주 (대학로)	혼:원혼의저주	
+S	셜록홈즈 모란점	셜록홈즈 모란점 성남	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=117
+T	당신의 사연이 도착했습니다		
+T	무명리		
+T	사라진 열쇠공		
+T	스파이		
+T	아임나빗		
+T	정의		
+T	제노플로라		
+T	FIND KEY	파인드 키	
 S	셜록홈즈 부평2호점	셜록홈즈 부평2호점 인천	https://sherlock-holmes.co.kr/reservation/index.php?sido=4&bno=101
 T	[프리미엄]스탕달 신드롬	스탕달 신드롬	
 T	꿈사탕(60분)	꿈사탕	
