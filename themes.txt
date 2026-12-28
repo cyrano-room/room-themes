@@ -1,4 +1,4 @@
-V	29974254
+V	29974258
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 L	37.25264	127.07439	
@@ -335,7 +335,7 @@ T	위험한 레시피(대학로)	위험한 레시피
 T	혼:원혼의저주 (대학로)	혼:원혼의저주	
 S	셜록홈즈 모란점	셜록홈즈 모란점 성남	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=117
 A	경기 성남 모란	경기 성남시 중원구 광명로 31, 휴먼팰리스 3층 304, 305, 306호
-L	37.43370	127.12920	area
+L	37.43348	127.13255	road
 T	당신의 사연이 도착했습니다		
 T	무명리		
 T	사라진 열쇠공		
@@ -412,7 +412,7 @@ T	A TOY (테마 설명 필독)	A TOY|어 토이
 T	WHO ARE U?	후 아 유|WHO ARE YOU	
 S	셜록홈즈 안산점	셜록홈즈 안산점 경기 안산	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=114
 A	경기 안산	경기 안산시 단원구 중앙대로 915, 월드코아빌딩 4층 13호
-L	37.32170	126.83090	city
+L	37.31716	126.83825	
 T	[프리미엄]블록버스터	블록버스터	
 T	미궁속의 프롬프트		
 T	별의 이면		
@@ -421,7 +421,7 @@ T	수수께끼의 성
 T	폭탄마 버니		
 S	셜록홈즈 용인역북점	셜록홈즈 용인역북점 경기 용인	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=112
 A	경기 용인	경기 용인시 처인구 명지로40번길 16, 3층
-L	37.24060	127.17860	city
+L	37.23163	127.18676	road
 T	그날 밤		
 T	여립		
 T	여행		
