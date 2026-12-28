@@ -1,4 +1,4 @@
-V	29974317
+V	29974335
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 L	37.25264	127.07439	
@@ -14,7 +14,7 @@ T	리포터	리포터 취재
 T	워너비		
 S	괴담저장소 강남점	괴담저장소 강남점 강남	https://m.booking.naver.com/booking/12/bizes/1335513
 A	서울 강남	서울 강남구 역삼로3길 20-5, 지하 1층
-L	37.49800	127.02800	area
+L	37.49486	127.03130	road
 T	제일기숙학원 성지순례	제일기숙학원	
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
 A	경기 안양 평촌	경기 안양시 동안구 평촌대로223번길 28, 에이스프라자 5층
@@ -349,7 +349,7 @@ T	파노라마
 T	파란지붕집		
 S	셜록홈즈 대구동성로점	셜록홈즈 대구동성로점 대구 동성로	https://sherlock-holmes.co.kr/reservation/index.php?sido=15&bno=84
 A	대구 동성로	대구 중구 동성로5길 45, 3층
-L	35.87070	128.59400	area
+L	35.86703	128.59942	road
 T	단잠		
 T	랑슈 뷰티연구소		
 T	지프리트의 심장 (동성로점)	지프리트의 심장	
@@ -378,7 +378,7 @@ T	위험한 레시피(대학로)	위험한 레시피
 T	혼:원혼의저주 (대학로)	혼:원혼의저주	
 S	셜록홈즈 동탄점	셜록홈즈 동탄점 경기 화성 동탄	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=79
 A	경기 화성 동탄	경기 화성시 동탄중심상가2길 5, 리더스프라자 3층
-L	37.20040	127.09560	area
+L	37.20599	127.07272	
 T	거짓말		
 T	귀신이 산다		
 T	던전을 부탁해		
@@ -418,7 +418,7 @@ T	[프리미엄]유품정리사(90분)	유품정리사	https://m.booking.naver.c
 T	[프리미엄]트라이앵글(90분)	트라이앵글	https://m.booking.naver.com/booking/12/bizes/1033386/items/5487918
 S	셜록홈즈 부천중동점	셜록홈즈 부천중동점 경기 부천 중동	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=104
 A	경기 부천 중동	경기 부천시 원미구 석천로183번길 11, 3층
-L	37.48680	126.76400	area
+L	37.50376	126.76251	
 T	트레이드		
 T	행운의 배달부 루시 (80분)	행운의 배달부 루시	
 T	DREAM THEATER (70분)	DREAM THEATER|드림시어터	
@@ -443,7 +443,7 @@ T	지하감옥
 T	혼:원혼의저주		
 S	셜록홈즈 서현점	셜록홈즈 서현점 경기 성남 서현	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=87
 A	경기 성남 서현	경기 성남시 분당구 분당로53번길 14, 지하 1층 106호
-L	37.38490	127.12330	area
+L	37.38378	127.12215	
 T	[프리미엄]디스트로이드(70분)	디스트로이드	
 T	대영어시대(어데하씬교?)	대영어시대	
 T	Below : 성 안 이야기	Below|빌로우	
@@ -506,7 +506,7 @@ T	투더제로
 T	호텔더게임(70분)	호텔더게임	
 S	셜록홈즈 아산점	셜록홈즈 아산점 충남 아산	https://sherlock-holmes.co.kr/reservation/index.php?sido=12&bno=86
 A	충남 아산	충남 아산시 번영로 220, 3층
-L	36.78990	127.00270	city
+L	36.78406	127.01497	
 T	[프리미엄]귀로여관 (65분)	귀로여관	
 T	[프리미엄]Carder	Carder|카더	
 T	노룸		
@@ -534,7 +534,7 @@ T	Guess who Knock Knock (70분)	Guess who Knock Knock|게스 후 낙낙
 T	Play or Die	플레이 오어 다이	
 S	셜록홈즈 여수점	셜록홈즈 여수점 전남 여수	https://sherlock-holmes.co.kr/reservation/index.php?sido=13&bno=44
 A	전남 여수	전남 여수시 시청동3길 35-18, 대형빌딩 2층
-L	34.75460	127.65990	city
+L	34.75893	127.66357	road
 T	무속인 살인사건		
 T	빛과 그림자:화이트의죽음2		
 T	이상한 나라의 초대		
@@ -544,7 +544,7 @@ T	파라오의 심판
 T	할머니는 마법사		
 S	셜록홈즈 용인동백점	셜록홈즈 용인동백점 경기 용인 동백	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=96
 A	경기 용인 동백	경기 용인시 기흥구 동백중앙로 283, 골드프라자 D동 303~305호
-L	37.26900	127.15280	area
+L	37.27795	127.15351	
 T	(프리미엄)방탈출오락실(75분)	방탈출오락실	
 T	그레텔		
 T	다우트		
@@ -563,7 +563,7 @@ T	패치워크
 T	히어		
 S	셜록홈즈 원주점	셜록홈즈 원주점 강원 원주	https://sherlock-holmes.co.kr/reservation/index.php?sido=17&bno=92
 A	강원 원주	강원 원주시 양지로 16, 201호
-L	37.35130	127.94760	city
+L	37.32493	127.98038	road
 T	경성		
 T	시간관리국		
 T	추적		
@@ -571,7 +571,7 @@ T	홍연
 T	Red&White	레드앤화이트	
 S	셜록홈즈 의정부점	셜록홈즈 의정부점 경기 의정부	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=61
 A	경기 의정부	경기 의정부시 행복로 16, 삼성빌딩 4층
-L	37.73810	127.03400	city
+L	37.74034	127.04883	road
 T	강령술		
 T	실종		
 T	SECURITY 야간 경비 근무	시큐리티 야간 경비 근무|야간 경비 근무	
@@ -611,14 +611,14 @@ T	이상한 나라의 초대
 T	호텔:사라진 다이아몬드		
 S	셜록홈즈 천안2호점	셜록홈즈 천안2호점 충남 천안	https://sherlock-holmes.co.kr/reservation/index.php?sido=12&bno=74
 A	충남 천안	충남 천안시 동남구 먹거리11길 33, 4층
-L	36.81500	127.11410	city
+L	36.81822	127.15631	road
 T	[프리미엄 테마]미즈몰리아와 수수께끼의 책	미즈몰리아와 수수께끼의 책	
 T	던전:비밀의문		
 T	인생은 실전이다 종만아		
 T	TIED	타이드	
 S	셜록홈즈 청주점	셜록홈즈 청주점 충북 청주	https://sherlock-holmes.co.kr/reservation/index.php?sido=12&bno=70
 A	충북 청주	충북 청주시 상당구 상당로81번길 58, 3층
-L	36.64210	127.48920	city
+L	36.63510	127.48702	road
 T	도둑들		
 T	무속인 살인사건		
 T	반고흐의방		
@@ -626,7 +626,7 @@ T	빛과 그림자:화이트의죽음2
 T	크라임씬		
 S	셜록홈즈 평택점	셜록홈즈 평택점 경기 평택	https://sherlock-holmes.co.kr/reservation/index.php?sido=9&bno=80
 A	경기 평택	경기 평택시 평택2로10번길 10-4, 2층
-L	36.99210	127.11280	city
+L	36.99171	127.08807	road
 T	도둑들		
 T	미녀와야수		
 T	반고흐의방		
@@ -634,7 +634,7 @@ T	지옥의 배달부
 T	혼:원혼의저주		
 S	소우주	소우주 경기 수원 인계	http://sowoojoo-escape.com/layout/res/home.php?go=rev.make
 A	경기 수원 인계	경기 수원시 팔달구 권광로187번길 26, 3층
-L	37.26820	127.02940	area
+L	37.26464	127.03181	road
 T	도고		http://sowoojoo-escape.com/layout/res/home.php?go=rev.make&s_theme_num=10
 T	마지막 유산		http://sowoojoo-escape.com/layout/res/home.php?go=rev.make&s_theme_num=11
 T	방과후 추리반 EP1.여고생 살인사건	방과후 추리반 EP1	http://sowoojoo-escape.com/layout/res/home.php?go=rev.make&s_theme_num=15
@@ -1041,7 +1041,7 @@ T	fl[ae]sh	플래시|플래쉬|플레시
 T	NOW HERE	나우 히어	
 S	황금열쇠 대구동성로2호점(더킹)	황금열쇠 대구동성로2호점(더킹)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=11
 A	대구 동성로	대구 중구 동성로6길 36, 4층
-L	35.87070	128.59400	area
+L	35.86882	128.59747	road
 T	2Ways	투 웨이즈|투 웨이스	
 T	냥탐정 셜록캣		
 T	다시, 너에게		
@@ -1052,7 +1052,7 @@ T	LAST	라스트
 T	PILGRIM	필그림	
 S	황금열쇠 대구동성로점(본점)	황금열쇠 대구동성로점(본점)	http://xn--jj0b998aq3cptw.com/layout/res/home.php?go=rev.make&s_zizum=1
 A	대구 동성로	대구 중구 동성로2길 18-12
-L	35.87070	128.59400	area
+L	35.86691	128.59624	road
 T	가이아 기적의땅		
 T	경산		
 T	타임스틸러		
