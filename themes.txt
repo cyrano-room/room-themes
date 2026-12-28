@@ -1,4 +1,4 @@
-V	29973611
+V	29973638
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 T	3318	삼삼일팔|3318 탈옥	
 T	매화		
@@ -474,6 +474,13 @@ T	히든 시나리오	히든시나리오	https://m.booking.naver.com/booking/12/
 T	HELLO, PRAY	헬로 프레이|HELLO PRAY	https://m.booking.naver.com/booking/12/bizes/1465742/items/6974651
 T	SCENE BEHIND THE SIN	씬 비하인드 더 씬	https://m.booking.naver.com/booking/12/bizes/1465742/items/6974601
 T	The Way Out	더 웨이 아웃|더웨이아웃	https://m.booking.naver.com/booking/12/bizes/1465742/items/6947817
+S	판타스트릭 1호점	판타스트릭 1호점 강남	https://fantastrick.co.kr/reserve
+T	태초의 신부	이브 프로젝트	https://fantastrick.co.kr/reserve?theme=firstfoundbride
+S	판타스트릭 2호점	판타스트릭 2호점 강남	https://fantastrick.co.kr/reserve
+T	사자의 서	북 오브 두아트|Book of Duat	https://fantastrick.co.kr/reserve?theme=bookofduat
+S	판타스트릭 TGC점	판타스트릭 TGC점 강남	https://fantastrick.co.kr/reserve
+T	락다운시티		https://fantastrick.co.kr/reserve?theme=ldc
+T	시간의 영속성		https://fantastrick.co.kr/reserve?theme=time
 S	포인트나인 강남점	포인트나인 강남점	https://point-nine.com/layout/res/home.php?go=rev.make&s_zizum=1
 T	EP1 : 시간이 멈춘 마을		
 T	EP2 : 열쇠공의 이중생활		
