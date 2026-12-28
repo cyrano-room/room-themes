@@ -1,4 +1,4 @@
-V	29973654
+V	29973676
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 T	3318	삼삼일팔|3318 탈옥	
 T	매화		
@@ -551,3 +551,4 @@ T	THE R?DDLE	더 리들|THE RIDDLE
 S	히든스위치 홍대점	히든스위치 홍대점 홍대	https://m.booking.naver.com/booking/13/bizes/324554
 T	AUDREY	오드리	
 T	MISSING	미싱	
+G	fantastrick.co.kr	path=/reserve	keep=theme	pay=30	pin=1	name=.rv-banner .rv-b-title b	pick=button[data-act=pick-theme]	month=.rcal-head b	next=button[data-act=cal-mon][data-d="1"]	prev=button[data-act=cal-mon][data-d="-1"]	cell=button[data-act=pick-date][data-date="{y}-{mm}-{dd}"]	off=.past	on=button.on[data-date="{y}-{mm}-{dd}"]	time=button.rv-slot[data-act=pick-time]	at=data-time	full=.full	busy=.rv-slot.wait	wait=900	shut=.rv-2col .notice.warn	hit=.rv-slot.on	done=.notice.ok
