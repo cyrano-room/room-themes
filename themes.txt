@@ -1,4 +1,4 @@
-V	29973704
+V	29973714
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 T	3318	삼삼일팔|3318 탈옥	
 T	매화		
@@ -373,8 +373,10 @@ T	퀘스트 : 여정의 시작
 T	PINOCCHIO(피노키오)		
 S	지구별방탈출 홍대픽처스점	지구별방탈출 홍대픽처스점 홍대	https://www.xn--2e0b040a4xj.com/reservation?branch=5
 T	헌터		
+S	찰리이스케이프 1호점	찰리이스케이프 1호점 잠실	https://m.booking.naver.com/booking/12/bizes/1105850
+T	퀴즈카페	퀴즈카페 1|퀴즈카페1	https://m.booking.naver.com/booking/12/bizes/1105850/items/5739089
 S	찰리이스케이프 2호점	찰리이스케이프 2호점 잠실	https://m.booking.naver.com/booking/12/bizes/1585385
-T	퀴즈카페2	퀴즈카페 2	
+T	퀴즈카페2	퀴즈카페 2	https://m.booking.naver.com/booking/12/bizes/1585385/items/7411891
 S	채널27 버터플라이점	채널27 버터플라이점 홍대	https://m.booking.naver.com/booking/12/bizes/1498729
 T	붐붐박사의 폭죽놀이 유토피아	붐붐박사	https://m.booking.naver.com/booking/12/bizes/1498729/items/7193259
 T	사요나라, 세이코!	사요나라 세이코|세이코	
