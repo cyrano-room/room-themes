@@ -1,4 +1,13 @@
-V	29973086
+V	29973611
+S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
+T	3318	삼삼일팔|3318 탈옥	
+T	매화		
+T	수곡리		
+T	순백향		
+S	골든타임 이스케이프 2호점	골든타임 이스케이프 2호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=2
+T	그날의 함성		
+T	리포터	리포터 취재	
+T	워너비		
 S	나비잠 1호점	나비잠 1호점 안양 평촌 범계	https://m.booking.naver.com/booking/12/bizes/1564927
 T	산군토벌기	범계: 산군토벌기|범계 산군토벌기	https://m.booking.naver.com/booking/12/bizes/1564927/items/7525534
 T	WHAT A TRIP!	왓 어 트립|왓어트립	
