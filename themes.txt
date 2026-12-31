@@ -1,4 +1,4 @@
-V	29978904
+V	29978906
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 L	37.25264	127.07439	
@@ -1110,4 +1110,5 @@ G	zeroworldkorea.com	path=/layout/res/home.php	here=1	keep=go,s_subj,zizum_num	c
 G	roomsa.co.kr	path=/reservation	late=1	fresh=1	place=.store-tabs button	placed=.store-tabs button[aria-pressed="true"]	name=.selected-theme-heading strong	pick=.theme-select-button strong	month=.calendar-header strong	next=button[aria-label="다음 달"]	prev=button[aria-label="이전 달"]	cell=.calendar-grid button,.calendar-unavailable	off=.calendar-unavailable	on=.calendar-grid button[aria-pressed="true"]	time=.theme-slot-button	busy=.card-loading
 G	oasismuseum.com	path=/ticket	keep=id	day=date	pay=10	block=#step1 .col-lg-6	name=[id^="tm_name"]	time=button.room_btn	at=data-time	full=.btn-closed	busy=[id^="loading"]
 G	xcape.kr	path=/booking	far=14	place=button.branch-chip[role="radio"]	placed=button.branch-chip[role="radio"][aria-checked="true"]	block=section.scroll-mt-28	name=h3 .truncate	cell=button[role="option"] .font-mono	on=button[role="option"][aria-selected="true"] .font-mono	time=.grid > button
+G	wecent.kr	path=/reservation	here=1	keep=theme	month=[data-calendar-title]	next=[data-calendar-next]	prev=[data-calendar-prev]	cell=button.calendar-cell[aria-label^="{y}-{mm}-{dd}"]	off=.past	on=button.calendar-cell.selected[aria-label^="{y}-{mm}-{dd}"]	time=[data-slots] button.slot
 #	매장의 위치(L 줄) © OpenStreetMap 기여자, ODbL. https://www.openstreetmap.org/copyright
