@@ -1,4 +1,4 @@
-V	29975391
+V	29977930
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 L	37.25264	127.07439	
@@ -870,7 +870,7 @@ T	월야애담-영문병행표기	월야애담
 S	키이스케이프 더오름	키이스케이프 더오름	https://keyescape.com/reservation1.php?zizum_num=14
 A	서울 강남	서울 강남구 테헤란로6길 30
 L	37.49662	127.03110	
-T	네드		
+T	네드	NERD	
 T	엔제리오		
 S	키이스케이프 메모리컴퍼니	키이스케이프 메모리컴퍼니	https://keyescape.com/reservation1.php?zizum_num=18
 A	서울 강남	서울 강남구 봉은사로2길 7, 지하 1층
@@ -878,6 +878,22 @@ L	37.50424	127.02569
 T	FILM BY BOB	필름 바이 밥|밥	
 T	FILM BY EDDY	필름 바이 에디|에디	
 T	FILM BY STEVE	필름 바이 스티브|스티브	
+S	키이스케이프 무비무드	키이스케이프 무비무드 서울 강남	https://keyescape.com/reservation1.php?zizum_num=25
+A	서울 강남	
+L	37.49800	127.02800	area
+T	5관 E열 4번		
+T	시아와세 환전소		
+T	AFTERLIFE AIRLINES	애프터라이프 에어라인|애프터라이프 에어라인즈	
+T	Cat's Lock	캣츠락	
+T	HAVE A GOOD TAPE, DAVE	해브 어 굿 테이프 데이브	
+T	ONCE OVEN A TIME	원스 오븐 어 타임	
+S	키이스케이프 무비무드 전주	키이스케이프 무비무드 전주 전북 전주	https://keyescape.com/reservation1.php?zizum_num=29
+A	전북 전주	
+L	35.82380	127.14730	city
+T	5관 E열 4번		
+T	AFTERLIFE AIRLINES	애프터라이프 에어라인|애프터라이프 에어라인즈	
+T	Cat's Lock	캣츠락	
+T	HAVE A GOOD TAPE, DAVE	해브 어 굿 테이프 데이브	
 S	키이스케이프 백산방역	키이스케이프 백산방역	https://keyescape.com/reservation1.php?zizum_num=31
 A	서울 홍대	서울 마포구 와우산로29마길 27, 1층, 지하 1층
 L	37.55505	126.92626	
