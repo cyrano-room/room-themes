@@ -1,4 +1,4 @@
-V	29978505
+V	29978904
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 L	37.25264	127.07439	
@@ -11,7 +11,7 @@ A	경기 수원 영통	경기 수원시 영통구 청명남로34번길 3, 5층 5
 L	37.25275	127.07599	
 T	그날의 함성		
 T	리포터	리포터 취재	
-T	워너비		
+T	워너비	꿀벌즈	
 S	괴담저장소 강남점	괴담저장소 강남점 강남	https://m.booking.naver.com/booking/12/bizes/1335513
 A	서울 강남	서울 강남구 역삼로3길 20-5, 지하 1층
 L	37.49486	127.03130	road
@@ -184,6 +184,14 @@ L	37.55236	126.92057
 T	선택받은 자60분	선택받은 자	
 T	하(HA) 60분	하|하(HA)	
 T	홈그라운드(Home Ground) 60분	홈그라운드	
+S	메이플스토리 이스케이프	메이플스토리 이스케이프 서울 홍대	https://maplestoryescape.com/themes
+A	서울 홍대	서울 마포구 와우산로 90
+L	37.55229	126.92393	
+T	도전! 무릉도장!	무릉도장	
+T	뒤죽박죽 루디브리엄	루디브리엄	
+T	에델슈타인 더 비기닝	에델슈타인	
+T	커닝시티, 사라진 사람들	커닝시티|메이플스토리 이스케이프 : 커닝시티, 사라진 사람들	
+T	헌티드 맨션으로 초대합니다	헌티드 맨션	
 S	비트포비아 강남던전	비트포비아 던전 강남던전	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=2
 A	서울 강남	서울 강남구 강남대로84길 33, 대우디오빌플러스 지하 1층
 L	37.49758	127.03109	
@@ -727,10 +735,19 @@ T	미씽 삭스 미스터리		https://oasismuseum.com/ticket?id=5
 T	배드 타임 (BÆD TIME)	BAED TIME|배드타임	https://oasismuseum.com/ticket?id=6
 T	업사이드 다운		https://oasismuseum.com/ticket?id=1
 T	하이 맥스 (HIGH MAX)	하이맥스	https://oasismuseum.com/ticket?id=8
+S	위센트 이머시브 홍대점	위센트 이머시브 홍대점 서울 홍대	https://wecent.kr/reservation
+A	서울 홍대	서울 마포구 독막로9길 23, 3층
+L	37.54945	126.91997	
+T	아득히 바라던 타오름에 대하여	아바타	https://wecent.kr/reservation?theme=1
 S	이머시브스튜디오 홍대2극장	이머시브스튜디오 홍대2극장 홍대	https://m.booking.naver.com/booking/12/bizes/1677218
 A	서울 홍대	
 L	37.55660	126.92340	area
 T	BLACK MUSE	블랙뮤즈|블랙 뮤즈	https://m.booking.naver.com/booking/12/bizes/1677218/items/7772044
+S	이스케이프월드	이스케이프월드 경기 수원 인계	https://m.booking.naver.com/booking/12/bizes/1413691
+A	경기 수원 인계	경기 수원시 팔달구 인계로 140, 시안프라자 3층 303호
+L	37.26671	127.03277	road
+T	방자전		https://m.booking.naver.com/booking/12/bizes/1413691/items/7378056
+T	이스케이프 스쿨	이스케잎 스쿨	https://m.booking.naver.com/booking/12/bizes/1413691/items/8205144
 S	제로월드 강남점	제로월드 강남점 강남	https://zeroworldkorea.com/layout/res/home.php?go=rev.make&s_subj=A&zizum_num=4
 A	서울 강남	서울 서초구 서초대로73길 40, 강남오피스텔 지하 1층
 L	37.50090	127.02452	
