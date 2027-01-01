@@ -1,4 +1,4 @@
-V	29978906
+V	29980122
 S	골든타임 이스케이프 1호점	골든타임 이스케이프 1호점 수원 영통	https://xn--bb0b44mb8pfwi.kr/layout/res/home.php?go=rev.make&s_zizum=1
 A	경기 수원 영통	경기 수원시 영통구 반달로7번길 16, 402, 403호
 L	37.25264	127.07439	
@@ -188,10 +188,15 @@ S	메이플스토리 이스케이프	메이플스토리 이스케이프 서울 �
 A	서울 홍대	서울 마포구 와우산로 90
 L	37.55229	126.92393	
 T	도전! 무릉도장!	무릉도장	
+B	https://ticket.yes24.com/Perf/60078
 T	뒤죽박죽 루디브리엄	루디브리엄	
+B	https://ticket.yes24.com/Perf/60082
 T	에델슈타인 더 비기닝	에델슈타인	
+B	https://ticket.yes24.com/Perf/60081
 T	커닝시티, 사라진 사람들	커닝시티|메이플스토리 이스케이프 : 커닝시티, 사라진 사람들	
+B	https://ticket.yes24.com/Perf/60007
 T	헌티드 맨션으로 초대합니다	헌티드 맨션	
+B	https://ticket.yes24.com/Perf/60080
 S	비트포비아 강남던전	비트포비아 던전 강남던전	https://xdungeon.net/layout/res/home.php?go=rev.main&s_zizum=2
 A	서울 강남	서울 강남구 강남대로84길 33, 대우디오빌플러스 지하 1층
 L	37.49758	127.03109	
